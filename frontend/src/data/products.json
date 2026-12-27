@@ -722,4 +722,306 @@
     "isFeatured": false,
     "createdAt": "2026-12-20"
   }
+,
+
+  {
+    "id": "PROD021",
+    "sku": "KRY-TOY-002",
+    "name": "Educational Puzzle Board",
+    "slug": "educational-puzzle-board",
+    "brand": "PlayWorld",
+    "categoryId": "CAT009",
+    "subcategory": "Educational Toys",
+    "description": "An interactive puzzle board designed for creative thinking and problem solving.",
+    "price": 499,
+    "mrp": 699,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 48 },
+    "inventory": { "quantity": 30, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1599629954294-14df9ecbf0a1?w=600",
+        "alt": "Educational puzzle toy",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Puzzle board",
+      "Material": "Wood",
+      "Usage": "Educational play"
+    },
+    "tags": ["puzzle", "toys", "education"],
+    "isFeatured": false,
+    "createdAt": "2026-12-21"
+  },
+  {
+    "id": "PROD022",
+    "sku": "KRY-GRC-002",
+    "name": "Organic Dry Fruits Gift Box",
+    "slug": "organic-dry-fruits-gift-box",
+    "brand": "DailyHarvest",
+    "categoryId": "CAT010",
+    "subcategory": "Dry Fruits",
+    "description": "A demo gift box containing assorted dry fruit selections.",
+    "price": 899,
+    "mrp": 1199,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 59 },
+    "inventory": { "quantity": 25, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?w=600",
+        "alt": "Assorted dry fruits",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Dry fruits gift box",
+      "Category": "Grocery",
+      "Usage": "Food and gifting"
+    },
+    "tags": ["dry fruits", "grocery", "gift"],
+    "isFeatured": false,
+    "createdAt": "2026-12-21"
+  },
+  {
+    "id": "PROD023",
+    "sku": "KRY-ELE-004",
+    "name": "Wireless Mechanical Keyboard",
+    "slug": "wireless-mechanical-keyboard",
+    "brand": "ByteBook",
+    "categoryId": "CAT001",
+    "subcategory": "Computer Accessories",
+    "description": "A wireless mechanical keyboard designed for comfortable typing and productivity.",
+    "price": 2499,
+    "mrp": 3299,
+    "currency": "INR",
+    "rating": { "average": 4.7, "count": 91 },
+    "inventory": { "quantity": 20, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600",
+        "alt": "Mechanical keyboard",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Connectivity": "Wireless",
+      "Type": "Mechanical",
+      "Usage": "Computing"
+    },
+    "tags": ["keyboard", "computer", "electronics"],
+    "isFeatured": true,
+    "createdAt": "2026-12-22"
+  },
+  {
+    "id": "PROD024",
+    "sku": "KRY-FAS-004",
+    "name": "Casual Denim Jacket",
+    "slug": "casual-denim-jacket",
+    "brand": "UrbanThread",
+    "categoryId": "CAT002",
+    "subcategory": "Clothing",
+    "description": "A versatile denim jacket for casual everyday outfits.",
+    "price": 1899,
+    "mrp": 2499,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 76 },
+    "inventory": { "quantity": 24, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?w=600",
+        "alt": "Denim jacket",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Denim",
+      "Style": "Casual",
+      "Fit": "Regular"
+    },
+    "tags": ["jacket", "denim", "fashion"],
+    "isFeatured": false,
+    "createdAt": "2026-12-22"
+  },
+  {
+    "id": "PROD025",
+    "sku": "KRY-HOM-003",
+    "name": "Minimal Wooden Desk Organizer",
+    "slug": "minimal-wooden-desk-organizer",
+    "brand": "CasaLiving",
+    "categoryId": "CAT003",
+    "subcategory": "Home Accessories",
+    "description": "A desk organizer for keeping stationery and everyday essentials arranged.",
+    "price": 699,
+    "mrp": 999,
+    "currency": "INR",
+    "rating": { "average": 4.4, "count": 39 },
+    "inventory": { "quantity": 33, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=600",
+        "alt": "Desk organizer",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Wood",
+      "Style": "Minimal",
+      "Usage": "Desk organization"
+    },
+    "tags": ["organizer", "home", "desk"],
+    "isFeatured": false,
+    "createdAt": "2026-12-22"
+  },
+  {
+    "id": "PROD026",
+    "sku": "KRY-BEA-003",
+    "name": "Daily Sun Protection Lotion",
+    "slug": "daily-sun-protection-lotion",
+    "brand": "GlowNest",
+    "categoryId": "CAT004",
+    "subcategory": "Skincare",
+    "description": "A demo sun protection skincare product for everyday personal care.",
+    "price": 399,
+    "mrp": 599,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 83 },
+    "inventory": { "quantity": 42, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=600",
+        "alt": "Skincare lotion",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Sun protection lotion",
+      "Category": "Skincare",
+      "Usage": "Daily skincare"
+    },
+    "tags": ["skincare", "lotion", "beauty"],
+    "isFeatured": false,
+    "createdAt": "2026-12-23"
+  },
+  {
+    "id": "PROD027",
+    "sku": "KRY-ACC-003",
+    "name": "Classic Round Sunglasses",
+    "slug": "classic-round-sunglasses",
+    "brand": "CarryAll",
+    "categoryId": "CAT005",
+    "subcategory": "Sunglasses",
+    "description": "A classic round-frame sunglasses design for everyday styling.",
+    "price": 999,
+    "mrp": 1499,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 65 },
+    "inventory": { "quantity": 29, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600",
+        "alt": "Round sunglasses",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Frame": "Round",
+      "Style": "Classic",
+      "Usage": "Fashion accessory"
+    },
+    "tags": ["sunglasses", "fashion", "accessories"],
+    "isFeatured": false,
+    "createdAt": "2026-12-23"
+  },
+  {
+    "id": "PROD028",
+    "sku": "KRY-AUD-003",
+    "name": "Over-Ear Gaming Headset",
+    "slug": "over-ear-gaming-headset",
+    "brand": "SoundCore",
+    "categoryId": "CAT006",
+    "subcategory": "Headsets",
+    "description": "An over-ear gaming headset designed for immersive audio experiences.",
+    "price": 2199,
+    "mrp": 2999,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 88 },
+    "inventory": { "quantity": 21, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1599669454699-248893623440?w=600",
+        "alt": "Gaming headset",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Over-ear headset",
+      "Connectivity": "Wired",
+      "Usage": "Gaming and audio"
+    },
+    "tags": ["gaming", "headset", "audio"],
+    "isFeatured": true,
+    "createdAt": "2026-12-23"
+  },
+  {
+    "id": "PROD029",
+    "sku": "KRY-BOK-003",
+    "name": "Weekly Productivity Planner",
+    "slug": "weekly-productivity-planner",
+    "brand": "ReadMore",
+    "categoryId": "CAT007",
+    "subcategory": "Planners",
+    "description": "A weekly planner for organizing goals, schedules and everyday tasks.",
+    "price": 349,
+    "mrp": 499,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 47 },
+    "inventory": { "quantity": 55, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1517842645767-c639042777db?w=600",
+        "alt": "Weekly planner notebook",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Format": "Weekly planner",
+      "Language": "English",
+      "Usage": "Planning and organization"
+    },
+    "tags": ["planner", "stationery", "productivity"],
+    "isFeatured": false,
+    "createdAt": "2026-12-24"
+  },
+  {
+    "id": "PROD030",
+    "sku": "KRY-SPT-003",
+    "name": "Resistance Bands Workout Set",
+    "slug": "resistance-bands-workout-set",
+    "brand": "FitCore",
+    "categoryId": "CAT008",
+    "subcategory": "Fitness Equipment",
+    "description": "A demo resistance band set for stretching and general fitness workouts.",
+    "price": 599,
+    "mrp": 899,
+    "currency": "INR",
+    "rating": { "average": 4.4, "count": 58 },
+    "inventory": { "quantity": 36, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1598289431512-b97b0917affc?w=600",
+        "alt": "Resistance bands",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Resistance bands",
+      "Usage": "Fitness and stretching",
+      "Set": "Multiple bands"
+    },
+    "tags": ["resistance bands", "fitness", "workout"],
+    "isFeatured": false,
+    "createdAt": "2026-12-24"
+  }
 ]
