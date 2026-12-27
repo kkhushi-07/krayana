@@ -2836,7 +2836,308 @@
     "isFeatured": false,
     "createdAt": "2026-12-27"
   }
+  ,
 
-
+  {
+    "id": "PROD091",
+    "sku": "KRY-ELE-011",
+    "name": "High-Speed WiFi Router",
+    "slug": "high-speed-wifi-router",
+    "brand": "NovaTech",
+    "categoryId": "CAT001",
+    "subcategory": "Networking Devices",
+    "description": "A high-speed wireless router concept listing for home connectivity and everyday internet use.",
+    "price": 2499,
+    "mrp": 3299,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 65 },
+    "inventory": { "quantity": 18, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600",
+        "alt": "Modern networking and technology workspace",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Wireless router",
+      "Connectivity": "WiFi",
+      "Usage": "Home networking"
+    },
+    "tags": ["router", "wifi", "electronics"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD092",
+    "sku": "KRY-FAS-011",
+    "name": "Elegant Formal Footwear",
+    "slug": "elegant-formal-footwear",
+    "brand": "UrbanStep",
+    "categoryId": "CAT002",
+    "subcategory": "Footwear",
+    "description": "Classic formal footwear concept listing for office wear and special occasions.",
+    "price": 1799,
+    "mrp": 2399,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 59 },
+    "inventory": { "quantity": 23, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600",
+        "alt": "Formal fashion footwear",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Formal footwear",
+      "Style": "Classic",
+      "Usage": "Office and occasions"
+    },
+    "tags": ["formal shoes", "footwear", "fashion"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD093",
+    "sku": "KRY-HOM-010",
+    "name": "Modern Decorative Storage Basket",
+    "slug": "modern-decorative-storage-basket",
+    "brand": "CasaLiving",
+    "categoryId": "CAT003",
+    "subcategory": "Home Organization",
+    "description": "A decorative storage basket concept listing for organizing household essentials.",
+    "price": 699,
+    "mrp": 999,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 47 },
+    "inventory": { "quantity": 29, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600",
+        "alt": "Modern home interior and decor",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Storage basket",
+      "Style": "Modern",
+      "Usage": "Home organization"
+    },
+    "tags": ["storage", "basket", "home"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD094",
+    "sku": "KRY-BEA-010",
+    "name": "Hydrating Lip Care Balm",
+    "slug": "hydrating-lip-care-balm",
+    "brand": "GlowNest",
+    "categoryId": "CAT004",
+    "subcategory": "Lip Care",
+    "description": "A demo lip care product concept listing for an everyday personal care routine.",
+    "price": 199,
+    "mrp": 299,
+    "currency": "INR",
+    "rating": { "average": 4.4, "count": 62 },
+    "inventory": { "quantity": 48, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600",
+        "alt": "Personal care and skincare products",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Lip care balm",
+      "Category": "Personal care",
+      "Usage": "Daily care"
+    },
+    "tags": ["lip care", "balm", "beauty"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD095",
+    "sku": "KRY-ACC-010",
+    "name": "Classic Everyday Leather Belt",
+    "slug": "classic-everyday-leather-belt",
+    "brand": "CarryAll",
+    "categoryId": "CAT005",
+    "subcategory": "Fashion Accessories",
+    "description": "A classic belt concept listing designed for everyday and formal styling.",
+    "price": 599,
+    "mrp": 899,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 53 },
+    "inventory": { "quantity": 31, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=600",
+        "alt": "Classic fashion accessory",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Fashion belt",
+      "Style": "Classic",
+      "Usage": "Everyday wear"
+    },
+    "tags": ["belt", "fashion", "accessories"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD096",
+    "sku": "KRY-AUD-010",
+    "name": "Premium Portable Audio Player",
+    "slug": "premium-portable-audio-player",
+    "brand": "SoundCore",
+    "categoryId": "CAT006",
+    "subcategory": "Audio Devices",
+    "description": "A portable audio player concept listing for music playback while travelling.",
+    "price": 1999,
+    "mrp": 2699,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 46 },
+    "inventory": { "quantity": 17, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
+        "alt": "Portable audio equipment",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Portable audio player",
+      "Usage": "Music playback",
+      "Category": "Audio"
+    },
+    "tags": ["audio player", "music", "audio"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD097",
+    "sku": "KRY-BOK-010",
+    "name": "Creative Business Idea Notebook",
+    "slug": "creative-business-idea-notebook",
+    "brand": "ReadMore",
+    "categoryId": "CAT007",
+    "subcategory": "Notebooks",
+    "description": "A notebook concept listing for documenting ideas, business plans and creative projects.",
+    "price": 299,
+    "mrp": 449,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 41 },
+    "inventory": { "quantity": 58, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=600",
+        "alt": "Notebook and stationery products",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Idea notebook",
+      "Language": "English",
+      "Usage": "Writing and planning"
+    },
+    "tags": ["notebook", "business", "stationery"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD098",
+    "sku": "KRY-SPT-010",
+    "name": "Insulated Sports Water Bottle",
+    "slug": "insulated-sports-water-bottle",
+    "brand": "FitCore",
+    "categoryId": "CAT008",
+    "subcategory": "Fitness Accessories",
+    "description": "A reusable insulated bottle concept listing for hydration during workouts and outdoor activities.",
+    "price": 649,
+    "mrp": 949,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 59 },
+    "inventory": { "quantity": 34, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600",
+        "alt": "Reusable water bottle",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Insulated bottle",
+      "Usage": "Sports and hydration",
+      "Category": "Fitness"
+    },
+    "tags": ["water bottle", "fitness", "sports"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD099",
+    "sku": "KRY-TOY-009",
+    "name": "Family Board Games Collection",
+    "slug": "family-board-games-collection",
+    "brand": "PlayWorld",
+    "categoryId": "CAT009",
+    "subcategory": "Board Games",
+    "description": "A demo family board game collection concept listing for group entertainment and play.",
+    "price": 799,
+    "mrp": 1199,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 67 },
+    "inventory": { "quantity": 24, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?w=600",
+        "alt": "Board games collection",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Board games",
+      "Usage": "Family entertainment",
+      "Category": "Toys and games"
+    },
+    "tags": ["board games", "family", "toys"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD100",
+    "sku": "KRY-GRC-009",
+    "name": "Premium Organic Tea Collection",
+    "slug": "premium-organic-tea-collection",
+    "brand": "DailyHarvest",
+    "categoryId": "CAT010",
+    "subcategory": "Tea and Beverages",
+    "description": "A demo tea collection concept listing for everyday beverage and pantry essentials.",
+    "price": 399,
+    "mrp": 599,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 58 },
+    "inventory": { "quantity": 40, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=600",
+        "alt": "Tea and beverage collection",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Tea collection",
+      "Category": "Beverages",
+      "Usage": "Pantry essentials"
+    },
+    "tags": ["tea", "beverages", "grocery"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  }
 ]
+
 
