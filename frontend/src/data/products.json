@@ -2232,5 +2232,308 @@
     "isFeatured": false,
     "createdAt": "2026-12-27"
   }
+  ,
+
+  {
+    "id": "PROD071",
+    "sku": "KRY-ELE-009",
+    "name": "Smart Wireless Bluetooth Speaker",
+    "slug": "smart-wireless-bluetooth-speaker",
+    "brand": "NovaTech",
+    "categoryId": "CAT001",
+    "subcategory": "Smart Devices",
+    "description": "A compact smart speaker concept listing for everyday entertainment and audio playback.",
+    "price": 2999,
+    "mrp": 3999,
+    "currency": "INR",
+    "rating": { "average": 4.7, "count": 83 },
+    "inventory": { "quantity": 21, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600",
+        "alt": "Wireless smart speaker",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Connectivity": "Bluetooth",
+      "Type": "Wireless speaker",
+      "Usage": "Home entertainment"
+    },
+    "tags": ["speaker", "bluetooth", "electronics"],
+    "isFeatured": true,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD072",
+    "sku": "KRY-FAS-009",
+    "name": "Classic Casual Loafers",
+    "slug": "classic-casual-loafers",
+    "brand": "UrbanStep",
+    "categoryId": "CAT002",
+    "subcategory": "Footwear",
+    "description": "Comfortable casual loafers designed for everyday and semi-formal styling.",
+    "price": 1599,
+    "mrp": 2199,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 71 },
+    "inventory": { "quantity": 24, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=600",
+        "alt": "Classic casual footwear",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Loafers",
+      "Style": "Casual",
+      "Closure": "Slip-on"
+    },
+    "tags": ["loafers", "footwear", "fashion"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD073",
+    "sku": "KRY-HOM-008",
+    "name": "Modern Multi-Level Storage Shelf",
+    "slug": "modern-multi-level-storage-shelf",
+    "brand": "CasaLiving",
+    "categoryId": "CAT003",
+    "subcategory": "Furniture",
+    "description": "A practical storage shelf concept listing for organizing everyday household essentials.",
+    "price": 2499,
+    "mrp": 3299,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 57 },
+    "inventory": { "quantity": 14, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1594620302200-9a762244a156?w=600",
+        "alt": "Modern storage shelf",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Storage shelf",
+      "Style": "Modern",
+      "Usage": "Home organization"
+    },
+    "tags": ["shelf", "storage", "home"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD074",
+    "sku": "KRY-BEA-008",
+    "name": "Nourishing Hair Serum",
+    "slug": "nourishing-hair-serum",
+    "brand": "GlowNest",
+    "categoryId": "CAT004",
+    "subcategory": "Hair Care",
+    "description": "A demo hair serum concept listing for an everyday personal care routine.",
+    "price": 399,
+    "mrp": 599,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 64 },
+    "inventory": { "quantity": 32, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600",
+        "alt": "Hair care serum",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Hair serum",
+      "Category": "Hair care",
+      "Usage": "Personal care"
+    },
+    "tags": ["hair serum", "hair care", "beauty"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD075",
+    "sku": "KRY-ACC-008",
+    "name": "Premium Travel Duffel Bag",
+    "slug": "premium-travel-duffel-bag",
+    "brand": "CarryAll",
+    "categoryId": "CAT005",
+    "subcategory": "Travel Bags",
+    "description": "A spacious travel duffel bag concept listing for short trips and everyday travel.",
+    "price": 1799,
+    "mrp": 2499,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 73 },
+    "inventory": { "quantity": 19, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600",
+        "alt": "Travel duffel bag",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Duffel bag",
+      "Usage": "Travel",
+      "Compartments": "Multiple"
+    },
+    "tags": ["duffel bag", "travel", "accessories"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD076",
+    "sku": "KRY-AUD-008",
+    "name": "Portable Conference Speakerphone",
+    "slug": "portable-conference-speakerphone",
+    "brand": "SoundCore",
+    "categoryId": "CAT006",
+    "subcategory": "Audio Devices",
+    "description": "A portable speakerphone concept listing for online meetings and voice communication.",
+    "price": 3299,
+    "mrp": 4299,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 48 },
+    "inventory": { "quantity": 13, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=600",
+        "alt": "Portable audio device",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Connectivity": "Wireless",
+      "Type": "Speakerphone",
+      "Usage": "Online meetings"
+    },
+    "tags": ["speakerphone", "audio", "meetings"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD077",
+    "sku": "KRY-BOK-008",
+    "name": "Premium Recipe Journal",
+    "slug": "premium-recipe-journal",
+    "brand": "ReadMore",
+    "categoryId": "CAT007",
+    "subcategory": "Journals",
+    "description": "A recipe journal concept listing for recording cooking ideas and favourite recipes.",
+    "price": 399,
+    "mrp": 549,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 42 },
+    "inventory": { "quantity": 36, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600",
+        "alt": "Recipe journal book",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Format": "Hardcover",
+      "Language": "English",
+      "Usage": "Recipe planning"
+    },
+    "tags": ["journal", "recipe", "stationery"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD078",
+    "sku": "KRY-SPT-008",
+    "name": "Premium Foam Roller",
+    "slug": "premium-foam-roller",
+    "brand": "FitCore",
+    "categoryId": "CAT008",
+    "subcategory": "Fitness Equipment",
+    "description": "A foam roller concept listing for stretching and general post-workout recovery routines.",
+    "price": 899,
+    "mrp": 1299,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 56 },
+    "inventory": { "quantity": 20, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600",
+        "alt": "Fitness and exercise equipment",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Foam roller",
+      "Usage": "Stretching and recovery",
+      "Category": "Fitness"
+    },
+    "tags": ["foam roller", "fitness", "exercise"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD079",
+    "sku": "KRY-TOY-007",
+    "name": "Magnetic Building Tiles Set",
+    "slug": "magnetic-building-tiles-set",
+    "brand": "PlayWorld",
+    "categoryId": "CAT009",
+    "subcategory": "Building Toys",
+    "description": "A magnetic building tile set concept listing for imaginative construction play.",
+    "price": 999,
+    "mrp": 1399,
+    "currency": "INR",
+    "rating": { "average": 4.7, "count": 69 },
+    "inventory": { "quantity": 22, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=600",
+        "alt": "Creative building toy set",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Magnetic building tiles",
+      "Usage": "Creative play",
+      "Category": "Toys and games"
+    },
+    "tags": ["magnetic tiles", "toys", "building"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD080",
+    "sku": "KRY-GRC-007",
+    "name": "Reusable Insulated Lunch Bag",
+    "slug": "reusable-insulated-lunch-bag",
+    "brand": "DailyHarvest",
+    "categoryId": "CAT010",
+    "subcategory": "Food Storage",
+    "description": "A reusable insulated lunch bag concept listing for carrying everyday meals.",
+    "price": 499,
+    "mrp": 749,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 54 },
+    "inventory": { "quantity": 31, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=600",
+        "alt": "Reusable lunch bag",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Insulated lunch bag",
+      "Usage": "Food carrying",
+      "Category": "Household essentials"
+    },
+    "tags": ["lunch bag", "food storage", "essentials"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  }
+
 ]
 
