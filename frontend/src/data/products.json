@@ -1628,6 +1628,307 @@
     "isFeatured": false,
     "createdAt": "2026-12-27"
   }
+  ,
 
+  {
+    "id": "PROD051",
+    "sku": "KRY-ELE-007",
+    "name": "Portable Tablet Device",
+    "slug": "portable-tablet-device",
+    "brand": "NovaTech",
+    "categoryId": "CAT001",
+    "subcategory": "Tablets",
+    "description": "A versatile tablet concept listing for reading, entertainment and everyday productivity.",
+    "price": 18999,
+    "mrp": 22999,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 72 },
+    "inventory": { "quantity": 18, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=600",
+        "alt": "Portable tablet device",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Display": "10 inch",
+      "Connectivity": "Wireless",
+      "Usage": "Productivity and entertainment"
+    },
+    "tags": ["tablet", "electronics", "device"],
+    "isFeatured": true,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD052",
+    "sku": "KRY-FAS-007",
+    "name": "Elegant Floral Summer Dress",
+    "slug": "elegant-floral-summer-dress",
+    "brand": "UrbanThread",
+    "categoryId": "CAT002",
+    "subcategory": "Women's Clothing",
+    "description": "A floral summer dress concept listing for casual and everyday styling.",
+    "price": 1499,
+    "mrp": 1999,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 68 },
+    "inventory": { "quantity": 26, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=600",
+        "alt": "Floral summer dress",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Style": "Summer dress",
+      "Pattern": "Floral",
+      "Fit": "Regular"
+    },
+    "tags": ["dress", "summer", "fashion"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD053",
+    "sku": "KRY-HOM-006",
+    "name": "Modern Ceramic Flower Planter",
+    "slug": "modern-ceramic-flower-planter",
+    "brand": "CasaLiving",
+    "categoryId": "CAT003",
+    "subcategory": "Planters",
+    "description": "A decorative ceramic planter designed for indoor plants and modern home interiors.",
+    "price": 599,
+    "mrp": 899,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 48 },
+    "inventory": { "quantity": 30, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600",
+        "alt": "Decorative plant planter",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Ceramic",
+      "Usage": "Indoor decoration",
+      "Style": "Modern"
+    },
+    "tags": ["planter", "plants", "home decor"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD054",
+    "sku": "KRY-BEA-006",
+    "name": "Premium Makeup Brush Set",
+    "slug": "premium-makeup-brush-set",
+    "brand": "GlowNest",
+    "categoryId": "CAT004",
+    "subcategory": "Makeup Accessories",
+    "description": "A demo makeup brush collection for everyday beauty and cosmetic routines.",
+    "price": 699,
+    "mrp": 999,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 57 },
+    "inventory": { "quantity": 34, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600",
+        "alt": "Makeup brushes and cosmetics",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Makeup brush set",
+      "Usage": "Beauty and cosmetics",
+      "Collection": "Demo listing"
+    },
+    "tags": ["makeup", "brushes", "beauty"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD055",
+    "sku": "KRY-ACC-006",
+    "name": "Minimalist Metal Bracelet",
+    "slug": "minimalist-metal-bracelet",
+    "brand": "CarryAll",
+    "categoryId": "CAT005",
+    "subcategory": "Jewellery",
+    "description": "A minimalist bracelet concept listing for everyday accessory styling.",
+    "price": 499,
+    "mrp": 799,
+    "currency": "INR",
+    "rating": { "average": 4.4, "count": 43 },
+    "inventory": { "quantity": 25, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600",
+        "alt": "Minimal metal bracelet",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Metal",
+      "Style": "Minimalist",
+      "Usage": "Fashion accessory"
+    },
+    "tags": ["bracelet", "jewellery", "accessories"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD056",
+    "sku": "KRY-AUD-006",
+    "name": "Compact Wired Earphones",
+    "slug": "compact-wired-earphones",
+    "brand": "SoundCore",
+    "categoryId": "CAT006",
+    "subcategory": "Earphones",
+    "description": "A compact wired earphone concept listing for everyday music and calls.",
+    "price": 399,
+    "mrp": 599,
+    "currency": "INR",
+    "rating": { "average": 4.3, "count": 79 },
+    "inventory": { "quantity": 55, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600",
+        "alt": "Compact audio earphones",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Connectivity": "Wired",
+      "Type": "Earphones",
+      "Usage": "Music and calls"
+    },
+    "tags": ["earphones", "audio", "music"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD057",
+    "sku": "KRY-BOK-006",
+    "name": "Illustrated Story Book Collection",
+    "slug": "illustrated-story-book-collection",
+    "brand": "ReadMore",
+    "categoryId": "CAT007",
+    "subcategory": "Books",
+    "description": "A demo illustrated story book collection for casual reading and entertainment.",
+    "price": 549,
+    "mrp": 799,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 52 },
+    "inventory": { "quantity": 40, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600",
+        "alt": "Illustrated book collection",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Format": "Paperback",
+      "Language": "English",
+      "Usage": "Reading"
+    },
+    "tags": ["story books", "reading", "books"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD058",
+    "sku": "KRY-SPT-006",
+    "name": "Adjustable Hand Grip Trainer",
+    "slug": "adjustable-hand-grip-trainer",
+    "brand": "FitCore",
+    "categoryId": "CAT008",
+    "subcategory": "Fitness Equipment",
+    "description": "An adjustable hand grip trainer concept listing for general grip-strength exercises.",
+    "price": 299,
+    "mrp": 449,
+    "currency": "INR",
+    "rating": { "average": 4.4, "count": 49 },
+    "inventory": { "quantity": 38, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1599058917212-d750089bc07c?w=600",
+        "alt": "Fitness training equipment",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Grip trainer",
+      "Feature": "Adjustable resistance",
+      "Usage": "Fitness training"
+    },
+    "tags": ["grip trainer", "fitness", "exercise"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD059",
+    "sku": "KRY-TOY-005",
+    "name": "Colourful Art and Craft Kit",
+    "slug": "colourful-art-and-craft-kit",
+    "brand": "PlayWorld",
+    "categoryId": "CAT009",
+    "subcategory": "Creative Toys",
+    "description": "A demo art and craft kit listing for creative activities and imaginative play.",
+    "price": 449,
+    "mrp": 649,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 61 },
+    "inventory": { "quantity": 32, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600",
+        "alt": "Art and craft supplies",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Art and craft kit",
+      "Usage": "Creative activities",
+      "Category": "Toys and games"
+    },
+    "tags": ["craft", "art", "creative toys"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD060",
+    "sku": "KRY-GRC-005",
+    "name": "Reusable Grocery Shopping Bag Set",
+    "slug": "reusable-grocery-shopping-bag-set",
+    "brand": "DailyHarvest",
+    "categoryId": "CAT010",
+    "subcategory": "Household Essentials",
+    "description": "A reusable shopping bag set concept listing for everyday grocery shopping.",
+    "price": 249,
+    "mrp": 399,
+    "currency": "INR",
+    "rating": { "average": 4.4, "count": 44 },
+    "inventory": { "quantity": 60, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=600",
+        "alt": "Reusable shopping bags",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Reusable bag set",
+      "Usage": "Grocery shopping",
+      "Category": "Household essentials"
+    },
+    "tags": ["shopping bags", "grocery", "reusable"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  }
 
 ]
