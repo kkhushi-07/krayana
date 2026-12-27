@@ -359,4 +359,367 @@
     "isFeatured": false,
     "createdAt": "2026-12-10"
   }
+
+
+,
+  {
+    "id": "PROD011",
+    "sku": "KRY-ELE-002",
+    "name": "Premium Smartphone",
+    "slug": "premium-smartphone",
+    "brand": "NovaTech",
+    "categoryId": "CAT001",
+    "subcategory": "Smartphones",
+    "description": "A modern smartphone designed for everyday productivity, entertainment and photography.",
+    "price": 14999,
+    "mrp": 17999,
+    "currency": "INR",
+    "rating": {
+      "average": 4.5,
+      "count": 85
+    },
+    "inventory": {
+      "quantity": 25,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1511709268805-701c1aee8a6f?w=600",
+        "alt": "Premium smartphone",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Display": "6.5 inch",
+      "Connectivity": "5G",
+      "Storage": "128 GB"
+    },
+    "tags": ["smartphone", "mobile", "electronics"],
+    "isFeatured": false,
+    "createdAt": "2026-12-11"
+  },
+  {
+    "id": "PROD012",
+    "sku": "KRY-ELE-003",
+    "name": "Everyday Performance Laptop",
+    "slug": "everyday-performance-laptop",
+    "brand": "ByteBook",
+    "categoryId": "CAT001",
+    "subcategory": "Laptops",
+    "description": "A versatile laptop suitable for everyday work, study and productivity.",
+    "price": 45999,
+    "mrp": 52999,
+    "currency": "INR",
+    "rating": {
+      "average": 4.6,
+      "count": 72
+    },
+    "inventory": {
+      "quantity": 15,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1496181133206-80ce9b88a853?w=600",
+        "alt": "Performance laptop",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "RAM": "16 GB",
+      "Storage": "512 GB SSD",
+      "Display": "15.6 inch"
+    },
+    "tags": ["laptop", "computer", "electronics"],
+    "isFeatured": true,
+    "createdAt": "2026-12-12"
+  },
+  {
+    "id": "PROD013",
+    "sku": "KRY-FAS-002",
+    "name": "Classic Cotton T-Shirt",
+    "slug": "classic-cotton-t-shirt",
+    "brand": "UrbanThread",
+    "categoryId": "CAT002",
+    "subcategory": "Clothing",
+    "description": "A comfortable cotton T-shirt designed for relaxed everyday styling.",
+    "price": 699,
+    "mrp": 999,
+    "currency": "INR",
+    "rating": {
+      "average": 4.4,
+      "count": 64
+    },
+    "inventory": {
+      "quantity": 60,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?w=600",
+        "alt": "Classic cotton T-shirt",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Cotton",
+      "Fit": "Regular",
+      "Style": "Casual"
+    },
+    "tags": ["tshirt", "clothing", "fashion"],
+    "isFeatured": false,
+    "createdAt": "2026-12-13"
+  },
+  {
+    "id": "PROD014",
+    "sku": "KRY-FAS-003",
+    "name": "Everyday Travel Backpack",
+    "slug": "everyday-travel-backpack",
+    "brand": "TrailCraft",
+    "categoryId": "CAT002",
+    "subcategory": "Bags",
+    "description": "A practical backpack with multiple compartments for everyday travel and work.",
+    "price": 1299,
+    "mrp": 1799,
+    "currency": "INR",
+    "rating": {
+      "average": 4.5,
+      "count": 93
+    },
+    "inventory": {
+      "quantity": 32,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600",
+        "alt": "Travel backpack",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Polyester",
+      "Compartments": "Multiple",
+      "Usage": "Travel and everyday"
+    },
+    "tags": ["backpack", "travel", "fashion"],
+    "isFeatured": false,
+    "createdAt": "2026-12-14"
+  },
+  {
+    "id": "PROD015",
+    "sku": "KRY-HOM-002",
+    "name": "Modern Table Lamp",
+    "slug": "modern-table-lamp",
+    "brand": "CasaLiving",
+    "categoryId": "CAT003",
+    "subcategory": "Lighting",
+    "description": "A contemporary table lamp designed for bedrooms, reading spaces and desks.",
+    "price": 1199,
+    "mrp": 1699,
+    "currency": "INR",
+    "rating": {
+      "average": 4.6,
+      "count": 51
+    },
+    "inventory": {
+      "quantity": 22,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600",
+        "alt": "Modern table lamp",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Metal",
+      "Style": "Modern",
+      "Usage": "Indoor lighting"
+    },
+    "tags": ["lamp", "lighting", "home"],
+    "isFeatured": false,
+    "createdAt": "2026-12-15"
+  },
+  {
+    "id": "PROD016",
+    "sku": "KRY-BEA-002",
+    "name": "Daily Face Serum",
+    "slug": "daily-face-serum",
+    "brand": "GlowNest",
+    "categoryId": "CAT004",
+    "subcategory": "Skincare",
+    "description": "A demo facial skincare serum for a simple daily skincare routine.",
+    "price": 549,
+    "mrp": 799,
+    "currency": "INR",
+    "rating": {
+      "average": 4.4,
+      "count": 78
+    },
+    "inventory": {
+      "quantity": 45,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600",
+        "alt": "Skincare serum",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Face serum",
+      "Usage": "Daily skincare",
+      "Size": "Demo listing"
+    },
+    "tags": ["serum", "skincare", "beauty"],
+    "isFeatured": false,
+    "createdAt": "2026-12-16"
+  },
+  {
+    "id": "PROD017",
+    "sku": "KRY-ACC-002",
+    "name": "Classic Everyday Handbag",
+    "slug": "classic-everyday-handbag",
+    "brand": "CarryAll",
+    "categoryId": "CAT005",
+    "subcategory": "Handbags",
+    "description": "A versatile everyday handbag with a minimal and timeless design.",
+    "price": 1599,
+    "mrp": 2199,
+    "currency": "INR",
+    "rating": {
+      "average": 4.5,
+      "count": 69
+    },
+    "inventory": {
+      "quantity": 19,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=600",
+        "alt": "Classic handbag",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Synthetic",
+      "Style": "Everyday",
+      "Closure": "Zip"
+    },
+    "tags": ["handbag", "bag", "accessories"],
+    "isFeatured": true,
+    "createdAt": "2026-12-17"
+  },
+  {
+    "id": "PROD018",
+    "sku": "KRY-AUD-002",
+    "name": "Wireless Bluetooth Earbuds",
+    "slug": "wireless-bluetooth-earbuds",
+    "brand": "SoundCore",
+    "categoryId": "CAT006",
+    "subcategory": "Earbuds",
+    "description": "Compact wireless earbuds designed for music, calls and everyday listening.",
+    "price": 1799,
+    "mrp": 2499,
+    "currency": "INR",
+    "rating": {
+      "average": 4.5,
+      "count": 108
+    },
+    "inventory": {
+      "quantity": 38,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600",
+        "alt": "Wireless earbuds",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Connectivity": "Bluetooth",
+      "Charging": "Charging case",
+      "Type": "Wireless earbuds"
+    },
+    "tags": ["earbuds", "wireless", "audio"],
+    "isFeatured": false,
+    "createdAt": "2026-12-18"
+  },
+  {
+    "id": "PROD019",
+    "sku": "KRY-BOK-002",
+    "name": "Premium Notebook Set",
+    "slug": "premium-notebook-set",
+    "brand": "ReadMore",
+    "categoryId": "CAT007",
+    "subcategory": "Stationery",
+    "description": "A practical notebook set for writing, planning and organizing everyday tasks.",
+    "price": 299,
+    "mrp": 449,
+    "currency": "INR",
+    "rating": {
+      "average": 4.3,
+      "count": 42
+    },
+    "inventory": {
+      "quantity": 70,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=600",
+        "alt": "Notebook and stationery",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Notebook set",
+      "Usage": "Writing and planning",
+      "Format": "A5"
+    },
+    "tags": ["notebook", "stationery", "books"],
+    "isFeatured": false,
+    "createdAt": "2026-12-19"
+  },
+  {
+    "id": "PROD020",
+    "sku": "KRY-SPT-002",
+    "name": "Non-Slip Yoga Mat",
+    "slug": "non-slip-yoga-mat",
+    "brand": "FitCore",
+    "categoryId": "CAT008",
+    "subcategory": "Yoga Equipment",
+    "description": "A comfortable exercise mat suitable for yoga, stretching and home workouts.",
+    "price": 799,
+    "mrp": 1199,
+    "currency": "INR",
+    "rating": {
+      "average": 4.6,
+      "count": 88
+    },
+    "inventory": {
+      "quantity": 27,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1544367567-0f2fcb009e0b?w=600",
+        "alt": "Yoga exercise mat",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Foam",
+      "Usage": "Yoga and exercise",
+      "Surface": "Non-slip"
+    },
+    "tags": ["yoga", "fitness", "exercise"],
+    "isFeatured": false,
+    "createdAt": "2026-12-20"
+  }
 ]
