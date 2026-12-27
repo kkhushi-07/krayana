@@ -1,0 +1,362 @@
+
+[
+  {
+    "id": "PROD001",
+    "sku": "KRY-ELE-001",
+    "name": "Premium Wireless Headphones",
+    "slug": "premium-wireless-headphones",
+    "brand": "SoundCore",
+    "categoryId": "CAT001",
+    "subcategory": "Headphones",
+    "description": "Comfortable wireless headphones with immersive sound and long battery life.",
+    "price": 2499,
+    "mrp": 3999,
+    "currency": "INR",
+    "rating": {
+      "average": 4.8,
+      "count": 124
+    },
+    "inventory": {
+      "quantity": 35,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
+        "alt": "Wireless headphones",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Connectivity": "Bluetooth",
+      "Battery": "Up to 30 hours",
+      "Type": "Over-ear"
+    },
+    "tags": ["wireless", "audio", "headphones"],
+    "isFeatured": true,
+    "createdAt": "2026-12-01"
+  },
+  {
+    "id": "PROD002",
+    "sku": "KRY-FAS-001",
+    "name": "Everyday Style Sneakers",
+    "slug": "everyday-style-sneakers",
+    "brand": "UrbanStep",
+    "categoryId": "CAT002",
+    "subcategory": "Footwear",
+    "description": "Lightweight everyday sneakers designed for comfort and casual styling.",
+    "price": 2199,
+    "mrp": 3499,
+    "currency": "INR",
+    "rating": {
+      "average": 4.7,
+      "count": 156
+    },
+    "inventory": {
+      "quantity": 42,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=600",
+        "alt": "Red sneakers",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Synthetic",
+      "Closure": "Lace-up",
+      "Style": "Casual"
+    },
+    "tags": ["sneakers", "shoes", "fashion"],
+    "isFeatured": true,
+    "createdAt": "2026-12-02"
+  },
+  {
+    "id": "PROD003",
+    "sku": "KRY-HOM-001",
+    "name": "Modern Decorative Vase",
+    "slug": "modern-decorative-vase",
+    "brand": "CasaLiving",
+    "categoryId": "CAT003",
+    "subcategory": "Home Decor",
+    "description": "A minimal decorative vase designed to add elegance to your living space.",
+    "price": 899,
+    "mrp": 1499,
+    "currency": "INR",
+    "rating": {
+      "average": 4.5,
+      "count": 67
+    },
+    "inventory": {
+      "quantity": 20,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1578500494198-246f612d3b3d?w=600",
+        "alt": "Decorative home vase",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Ceramic",
+      "Style": "Minimal",
+      "Usage": "Indoor decoration"
+    },
+    "tags": ["home", "decor", "vase"],
+    "isFeatured": false,
+    "createdAt": "2026-12-03"
+  },
+  {
+    "id": "PROD004",
+    "sku": "KRY-BEA-001",
+    "name": "Daily Hydration Skincare Set",
+    "slug": "daily-hydration-skincare-set",
+    "brand": "GlowNest",
+    "categoryId": "CAT004",
+    "subcategory": "Skincare",
+    "description": "A demo skincare collection featuring daily hydration essentials.",
+    "price": 1299,
+    "mrp": 1799,
+    "currency": "INR",
+    "rating": {
+      "average": 4.6,
+      "count": 91
+    },
+    "inventory": {
+      "quantity": 28,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600",
+        "alt": "Skincare products",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Skincare set",
+      "SkinType": "All skin types",
+      "Usage": "Daily"
+    },
+    "tags": ["beauty", "skincare", "hydration"],
+    "isFeatured": true,
+    "createdAt": "2026-12-04"
+  },
+  {
+    "id": "PROD005",
+    "sku": "KRY-ACC-001",
+    "name": "Classic Minimal Watch",
+    "slug": "classic-minimal-watch",
+    "brand": "TimeCraft",
+    "categoryId": "CAT005",
+    "subcategory": "Watches",
+    "description": "A timeless minimalist watch suitable for everyday and formal styling.",
+    "price": 1899,
+    "mrp": 2999,
+    "currency": "INR",
+    "rating": {
+      "average": 4.6,
+      "count": 98
+    },
+    "inventory": {
+      "quantity": 18,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
+        "alt": "Minimal wristwatch",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Display": "Analog",
+      "Strap": "Leather",
+      "Style": "Minimal"
+    },
+    "tags": ["watch", "accessories", "fashion"],
+    "isFeatured": true,
+    "createdAt": "2026-12-05"
+  },
+  {
+    "id": "PROD006",
+    "sku": "KRY-AUD-001",
+    "name": "Portable Bluetooth Speaker",
+    "slug": "portable-bluetooth-speaker",
+    "brand": "SoundCore",
+    "categoryId": "CAT006",
+    "subcategory": "Speakers",
+    "description": "A compact Bluetooth speaker designed for portable music playback.",
+    "price": 1599,
+    "mrp": 2499,
+    "currency": "INR",
+    "rating": {
+      "average": 4.4,
+      "count": 73
+    },
+    "inventory": {
+      "quantity": 31,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600",
+        "alt": "Portable Bluetooth speaker",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Connectivity": "Bluetooth",
+      "Battery": "Up to 12 hours",
+      "Type": "Portable speaker"
+    },
+    "tags": ["speaker", "bluetooth", "audio"],
+    "isFeatured": false,
+    "createdAt": "2026-12-06"
+  },
+  {
+    "id": "PROD007",
+    "sku": "KRY-BOK-001",
+    "name": "The Art of Creative Thinking",
+    "slug": "art-of-creative-thinking",
+    "brand": "ReadMore",
+    "categoryId": "CAT007",
+    "subcategory": "Books",
+    "description": "A demo book for exploring ideas, creativity and better thinking habits.",
+    "price": 399,
+    "mrp": 599,
+    "currency": "INR",
+    "rating": {
+      "average": 4.7,
+      "count": 54
+    },
+    "inventory": {
+      "quantity": 50,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600",
+        "alt": "Book cover",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Format": "Paperback",
+      "Language": "English",
+      "Category": "Self-development"
+    },
+    "tags": ["book", "reading", "creativity"],
+    "isFeatured": false,
+    "createdAt": "2026-12-07"
+  },
+  {
+    "id": "PROD008",
+    "sku": "KRY-SPT-001",
+    "name": "Fitness Training Dumbbells",
+    "slug": "fitness-training-dumbbells",
+    "brand": "FitCore",
+    "categoryId": "CAT008",
+    "subcategory": "Fitness Equipment",
+    "description": "Compact fitness dumbbells for home exercise and strength training.",
+    "price": 999,
+    "mrp": 1499,
+    "currency": "INR",
+    "rating": {
+      "average": 4.5,
+      "count": 82
+    },
+    "inventory": {
+      "quantity": 24,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600",
+        "alt": "Fitness training equipment",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Rubber coated",
+      "Usage": "Home workout",
+      "Type": "Strength training"
+    },
+    "tags": ["fitness", "gym", "workout"],
+    "isFeatured": false,
+    "createdAt": "2026-12-08"
+  },
+  {
+    "id": "PROD009",
+    "sku": "KRY-TOY-001",
+    "name": "Creative Building Blocks Set",
+    "slug": "creative-building-blocks-set",
+    "brand": "PlayWorld",
+    "categoryId": "CAT009",
+    "subcategory": "Building Toys",
+    "description": "A demo creative building block set for imaginative play.",
+    "price": 799,
+    "mrp": 1199,
+    "currency": "INR",
+    "rating": {
+      "average": 4.5,
+      "count": 63
+    },
+    "inventory": {
+      "quantity": 16,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=600",
+        "alt": "Colourful toys",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Plastic",
+      "Type": "Building blocks",
+      "AgeGroup": "Demo listing"
+    },
+    "tags": ["toys", "games", "building blocks"],
+    "isFeatured": false,
+    "createdAt": "2026-12-09"
+  },
+  {
+    "id": "PROD010",
+    "sku": "KRY-GRC-001",
+    "name": "Fresh Grocery Essentials Basket",
+    "slug": "fresh-grocery-essentials-basket",
+    "brand": "DailyHarvest",
+    "categoryId": "CAT010",
+    "subcategory": "Groceries",
+    "description": "A demo grocery basket featuring everyday household essentials.",
+    "price": 699,
+    "mrp": 899,
+    "currency": "INR",
+    "rating": {
+      "average": 4.3,
+      "count": 45
+    },
+    "inventory": {
+      "quantity": 40,
+      "status": "in_stock"
+    },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=600",
+        "alt": "Fresh grocery produce",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Grocery basket",
+      "Usage": "Daily essentials"
+    },
+    "tags": ["grocery", "essentials", "daily needs"],
+    "isFeatured": false,
+    "createdAt": "2026-12-10"
+  }
+]

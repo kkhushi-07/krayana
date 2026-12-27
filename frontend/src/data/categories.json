@@ -1,0 +1,62 @@
+[
+  {
+    "id": "CAT001",
+    "name": "Electronics",
+    "slug": "electronics",
+    "description": "Smart devices, gadgets and electronic essentials"
+  },
+  {
+    "id": "CAT002",
+    "name": "Fashion",
+    "slug": "fashion",
+    "description": "Clothing, footwear and everyday fashion"
+  },
+  {
+    "id": "CAT003",
+    "name": "Home & Living",
+    "slug": "home-living",
+    "description": "Furniture, decor and home essentials"
+  },
+  {
+    "id": "CAT004",
+    "name": "Beauty",
+    "slug": "beauty",
+    "description": "Beauty, skincare and personal care products"
+  },
+  {
+    "id": "CAT005",
+    "name": "Accessories",
+    "slug": "accessories",
+    "description": "Watches, bags, sunglasses and accessories"
+  },
+  {
+    "id": "CAT006",
+    "name": "Audio",
+    "slug": "audio",
+    "description": "Headphones, speakers and audio devices"
+  },
+  {
+    "id": "CAT007",
+    "name": "Books & Stationery",
+    "slug": "books-stationery",
+    "description": "Books, notebooks and stationery products"
+  },
+  {
+    "id": "CAT008",
+    "name": "Sports & Fitness",
+    "slug": "sports-fitness",
+    "description": "Sports equipment and fitness essentials"
+  },
+  {
+    "id": "CAT009",
+    "name": "Toys & Games",
+    "slug": "toys-games",
+    "description": "Toys, board games and entertainment products"
+  },
+  {
+    "id": "CAT010",
+    "name": "Grocery & Essentials",
+    "slug": "grocery-essentials",
+    "description": "Daily groceries and household essentials"
+  }
+]
