@@ -1930,5 +1930,307 @@
     "isFeatured": false,
     "createdAt": "2026-12-27"
   }
+  ,
 
+  {
+    "id": "PROD061",
+    "sku": "KRY-ELE-008",
+    "name": "Full HD Computer Monitor",
+    "slug": "full-hd-computer-monitor",
+    "brand": "NovaTech",
+    "categoryId": "CAT001",
+    "subcategory": "Monitors",
+    "description": "A computer monitor concept listing for everyday productivity and entertainment.",
+    "price": 8999,
+    "mrp": 10999,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 74 },
+    "inventory": { "quantity": 16, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600",
+        "alt": "Desktop computer monitor",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Resolution": "Full HD",
+      "Type": "LED monitor",
+      "Usage": "Computing"
+    },
+    "tags": ["monitor", "computer", "electronics"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD062",
+    "sku": "KRY-FAS-008",
+    "name": "Elegant Women's Handbag",
+    "slug": "elegant-womens-handbag",
+    "brand": "UrbanThread",
+    "categoryId": "CAT002",
+    "subcategory": "Fashion",
+    "description": "An elegant handbag concept listing for everyday fashion and styling.",
+    "price": 1699,
+    "mrp": 2299,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 82 },
+    "inventory": { "quantity": 22, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600",
+        "alt": "Elegant handbag",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Style": "Elegant",
+      "Type": "Handbag",
+      "Usage": "Everyday fashion"
+    },
+    "tags": ["handbag", "fashion", "accessories"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD063",
+    "sku": "KRY-HOM-007",
+    "name": "Soft Cotton Bedsheet Set",
+    "slug": "soft-cotton-bedsheet-set",
+    "brand": "CasaLiving",
+    "categoryId": "CAT003",
+    "subcategory": "Bedding",
+    "description": "A comfortable cotton bedsheet set concept listing for everyday bedroom styling.",
+    "price": 1299,
+    "mrp": 1799,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 66 },
+    "inventory": { "quantity": 27, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600",
+        "alt": "Bedroom bedding set",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Cotton",
+      "Type": "Bedsheet set",
+      "Usage": "Bedroom"
+    },
+    "tags": ["bedsheet", "bedding", "home"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD064",
+    "sku": "KRY-BEA-007",
+    "name": "Nourishing Hair Care Shampoo",
+    "slug": "nourishing-hair-care-shampoo",
+    "brand": "GlowNest",
+    "categoryId": "CAT004",
+    "subcategory": "Hair Care",
+    "description": "A demo hair care shampoo product for an everyday personal care routine.",
+    "price": 299,
+    "mrp": 449,
+    "currency": "INR",
+    "rating": { "average": 4.4, "count": 59 },
+    "inventory": { "quantity": 41, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600",
+        "alt": "Personal care product",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Shampoo",
+      "Category": "Hair care",
+      "Usage": "Personal care"
+    },
+    "tags": ["shampoo", "hair care", "beauty"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD065",
+    "sku": "KRY-ACC-007",
+    "name": "Premium Metal Wristwatch",
+    "slug": "premium-metal-wristwatch",
+    "brand": "TimeCraft",
+    "categoryId": "CAT005",
+    "subcategory": "Watches",
+    "description": "A modern metal wristwatch concept listing for casual and formal styling.",
+    "price": 2499,
+    "mrp": 3299,
+    "currency": "INR",
+    "rating": { "average": 4.7, "count": 91 },
+    "inventory": { "quantity": 19, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
+        "alt": "Metal wristwatch",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Display": "Analog",
+      "Strap": "Metal",
+      "Style": "Modern"
+    },
+    "tags": ["watch", "wristwatch", "accessories"],
+    "isFeatured": true,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD066",
+    "sku": "KRY-AUD-007",
+    "name": "Studio Over-Ear Headphones",
+    "slug": "studio-over-ear-headphones",
+    "brand": "SoundCore",
+    "categoryId": "CAT006",
+    "subcategory": "Headphones",
+    "description": "Over-ear headphones concept listing for everyday music and entertainment.",
+    "price": 2799,
+    "mrp": 3699,
+    "currency": "INR",
+    "rating": { "average": 4.7, "count": 96 },
+    "inventory": { "quantity": 23, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
+        "alt": "Over-ear headphones",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Over-ear",
+      "Connectivity": "Wireless",
+      "Usage": "Music and entertainment"
+    },
+    "tags": ["headphones", "wireless", "audio"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD067",
+    "sku": "KRY-BOK-007",
+    "name": "Professional Writing Pen Set",
+    "slug": "professional-writing-pen-set",
+    "brand": "ReadMore",
+    "categoryId": "CAT007",
+    "subcategory": "Stationery",
+    "description": "A writing pen set concept listing for office, study and everyday stationery needs.",
+    "price": 249,
+    "mrp": 399,
+    "currency": "INR",
+    "rating": { "average": 4.4, "count": 38 },
+    "inventory": { "quantity": 65, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600",
+        "alt": "Writing stationery",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Writing pen set",
+      "Usage": "Office and study",
+      "Category": "Stationery"
+    },
+    "tags": ["pens", "writing", "stationery"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD068",
+    "sku": "KRY-SPT-007",
+    "name": "Premium Exercise Resistance Kit",
+    "slug": "premium-exercise-resistance-kit",
+    "brand": "FitCore",
+    "categoryId": "CAT008",
+    "subcategory": "Fitness Equipment",
+    "description": "A demo resistance exercise kit for general fitness and home workout routines.",
+    "price": 899,
+    "mrp": 1299,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 63 },
+    "inventory": { "quantity": 29, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600",
+        "alt": "Fitness workout equipment",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Resistance exercise kit",
+      "Usage": "Home fitness",
+      "Category": "Sports"
+    },
+    "tags": ["fitness", "exercise", "workout"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD069",
+    "sku": "KRY-TOY-006",
+    "name": "Creative Colouring Book Set",
+    "slug": "creative-colouring-book-set",
+    "brand": "PlayWorld",
+    "categoryId": "CAT009",
+    "subcategory": "Creative Toys",
+    "description": "A colouring book set concept listing for drawing and creative activities.",
+    "price": 349,
+    "mrp": 499,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 57 },
+    "inventory": { "quantity": 43, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600",
+        "alt": "Colouring and art supplies",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Colouring book set",
+      "Usage": "Creative activities",
+      "Category": "Toys and games"
+    },
+    "tags": ["colouring", "books", "creative toys"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD070",
+    "sku": "KRY-GRC-006",
+    "name": "Reusable Food Storage Container Set",
+    "slug": "reusable-food-storage-container-set",
+    "brand": "DailyHarvest",
+    "categoryId": "CAT010",
+    "subcategory": "Kitchen Essentials",
+    "description": "A demo reusable food storage set concept listing for organizing everyday kitchen items.",
+    "price": 549,
+    "mrp": 799,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 51 },
+    "inventory": { "quantity": 36, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600",
+        "alt": "Kitchen food storage products",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Food storage set",
+      "Usage": "Kitchen organization",
+      "Category": "Household essentials"
+    },
+    "tags": ["storage", "kitchen", "essentials"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  }
 ]
+
