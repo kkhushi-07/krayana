@@ -1326,5 +1326,308 @@
     "isFeatured": false,
     "createdAt": "2026-12-27"
   }
+  ,
+
+  {
+    "id": "PROD041",
+    "sku": "KRY-ELE-006",
+    "name": "Wireless Optical Mouse",
+    "slug": "wireless-optical-mouse",
+    "brand": "ByteBook",
+    "categoryId": "CAT001",
+    "subcategory": "Computer Accessories",
+    "description": "An ergonomic wireless mouse designed for comfortable everyday computer use.",
+    "price": 699,
+    "mrp": 999,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 74 },
+    "inventory": { "quantity": 45, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=600",
+        "alt": "Wireless optical mouse",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Connectivity": "Wireless",
+      "Type": "Optical mouse",
+      "Usage": "Computer accessories"
+    },
+    "tags": ["mouse", "computer", "electronics"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD042",
+    "sku": "KRY-FAS-006",
+    "name": "Premium Casual Hoodie",
+    "slug": "premium-casual-hoodie",
+    "brand": "UrbanThread",
+    "categoryId": "CAT002",
+    "subcategory": "Clothing",
+    "description": "A comfortable casual hoodie designed for relaxed everyday outfits.",
+    "price": 1399,
+    "mrp": 1999,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 81 },
+    "inventory": { "quantity": 28, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600",
+        "alt": "Casual hoodie",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Cotton blend",
+      "Style": "Casual",
+      "Fit": "Regular"
+    },
+    "tags": ["hoodie", "clothing", "fashion"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD043",
+    "sku": "KRY-HOM-005",
+    "name": "Modern Wall Clock",
+    "slug": "modern-wall-clock",
+    "brand": "CasaLiving",
+    "categoryId": "CAT003",
+    "subcategory": "Home Decor",
+    "description": "A modern decorative wall clock for bedrooms, living rooms and workspaces.",
+    "price": 899,
+    "mrp": 1299,
+    "currency": "INR",
+    "rating": { "average": 4.4, "count": 53 },
+    "inventory": { "quantity": 21, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=600",
+        "alt": "Decorative wall clock",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Wall clock",
+      "Style": "Modern",
+      "Usage": "Home decoration"
+    },
+    "tags": ["clock", "home", "decor"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD044",
+    "sku": "KRY-BEA-005",
+    "name": "Daily Body Moisturizer",
+    "slug": "daily-body-moisturizer",
+    "brand": "GlowNest",
+    "categoryId": "CAT004",
+    "subcategory": "Personal Care",
+    "description": "A demo body moisturizer for everyday personal care and skincare routines.",
+    "price": 449,
+    "mrp": 649,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 67 },
+    "inventory": { "quantity": 37, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600",
+        "alt": "Body moisturizer product",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Body moisturizer",
+      "Usage": "Personal care",
+      "Category": "Skincare"
+    },
+    "tags": ["moisturizer", "skincare", "beauty"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD045",
+    "sku": "KRY-ACC-005",
+    "name": "Classic Leather Wallet",
+    "slug": "classic-leather-wallet",
+    "brand": "CarryAll",
+    "categoryId": "CAT005",
+    "subcategory": "Wallets",
+    "description": "A compact classic wallet designed for carrying everyday essentials.",
+    "price": 799,
+    "mrp": 1199,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 58 },
+    "inventory": { "quantity": 32, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=600",
+        "alt": "Classic wallet",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Wallet",
+      "Style": "Classic",
+      "Usage": "Everyday accessory"
+    },
+    "tags": ["wallet", "fashion", "accessories"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD046",
+    "sku": "KRY-AUD-005",
+    "name": "Professional USB Microphone",
+    "slug": "professional-usb-microphone",
+    "brand": "SoundCore",
+    "categoryId": "CAT006",
+    "subcategory": "Microphones",
+    "description": "A USB microphone concept listing for recording, streaming and online communication.",
+    "price": 2499,
+    "mrp": 3299,
+    "currency": "INR",
+    "rating": { "average": 4.7, "count": 63 },
+    "inventory": { "quantity": 17, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=600",
+        "alt": "Recording microphone",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Connectivity": "USB",
+      "Type": "Microphone",
+      "Usage": "Recording and streaming"
+    },
+    "tags": ["microphone", "recording", "audio"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD047",
+    "sku": "KRY-BOK-005",
+    "name": "Creative Art Sketchbook",
+    "slug": "creative-art-sketchbook",
+    "brand": "ReadMore",
+    "categoryId": "CAT007",
+    "subcategory": "Art Supplies",
+    "description": "A sketchbook for drawing, illustration and creative art practice.",
+    "price": 279,
+    "mrp": 399,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 46 },
+    "inventory": { "quantity": 52, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600",
+        "alt": "Art and drawing supplies",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Sketchbook",
+      "Usage": "Drawing and illustration",
+      "Category": "Art supplies"
+    },
+    "tags": ["sketchbook", "art", "stationery"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD048",
+    "sku": "KRY-SPT-005",
+    "name": "Fitness Training Gloves",
+    "slug": "fitness-training-gloves",
+    "brand": "FitCore",
+    "categoryId": "CAT008",
+    "subcategory": "Fitness Equipment",
+    "description": "Training gloves designed to support grip during general fitness exercises.",
+    "price": 499,
+    "mrp": 749,
+    "currency": "INR",
+    "rating": { "average": 4.4, "count": 61 },
+    "inventory": { "quantity": 34, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600",
+        "alt": "Fitness training equipment",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Training gloves",
+      "Usage": "Fitness",
+      "Fit": "Adjustable"
+    },
+    "tags": ["gloves", "fitness", "workout"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD049",
+    "sku": "KRY-TOY-004",
+    "name": "Soft Plush Teddy Bear",
+    "slug": "soft-plush-teddy-bear",
+    "brand": "PlayWorld",
+    "categoryId": "CAT009",
+    "subcategory": "Soft Toys",
+    "description": "A soft plush teddy bear designed as a demo gift and toy listing.",
+    "price": 599,
+    "mrp": 899,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 72 },
+    "inventory": { "quantity": 25, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=600",
+        "alt": "Plush teddy bear",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Plush toy",
+      "Material": "Soft fabric",
+      "Usage": "Toy and gifting"
+    },
+    "tags": ["teddy bear", "toy", "gift"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD050",
+    "sku": "KRY-GRC-004",
+    "name": "Reusable Kitchen Storage Set",
+    "slug": "reusable-kitchen-storage-set",
+    "brand": "DailyHarvest",
+    "categoryId": "CAT010",
+    "subcategory": "Household Essentials",
+    "description": "A demo reusable storage container set for organizing everyday kitchen essentials.",
+    "price": 649,
+    "mrp": 949,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 55 },
+    "inventory": { "quantity": 30, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600",
+        "alt": "Kitchen food storage",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Storage containers",
+      "Usage": "Kitchen organization",
+      "Category": "Household essentials"
+    },
+    "tags": ["kitchen", "storage", "essentials"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  }
+
 
 ]
