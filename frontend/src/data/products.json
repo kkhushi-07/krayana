@@ -2534,6 +2534,309 @@
     "isFeatured": false,
     "createdAt": "2026-12-27"
   }
+  ,
+
+  {
+    "id": "PROD081",
+    "sku": "KRY-ELE-010",
+    "name": "Smart Fitness Tracking Band",
+    "slug": "smart-fitness-tracking-band",
+    "brand": "NovaTech",
+    "categoryId": "CAT001",
+    "subcategory": "Wearable Devices",
+    "description": "A fitness tracking band concept listing for monitoring everyday activity and workouts.",
+    "price": 1999,
+    "mrp": 2699,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 78 },
+    "inventory": { "quantity": 24, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1557935728-e6d1eaabe558?w=600",
+        "alt": "Smart fitness tracking band",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Fitness band",
+      "Connectivity": "Bluetooth",
+      "Usage": "Activity tracking"
+    },
+    "tags": ["fitness band", "wearable", "electronics"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD082",
+    "sku": "KRY-FAS-010",
+    "name": "Classic High-Rise Jeans",
+    "slug": "classic-high-rise-jeans",
+    "brand": "UrbanThread",
+    "categoryId": "CAT002",
+    "subcategory": "Women's Clothing",
+    "description": "A classic high-rise denim jeans concept listing for casual everyday styling.",
+    "price": 1299,
+    "mrp": 1799,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 73 },
+    "inventory": { "quantity": 30, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600",
+        "alt": "Classic denim jeans",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Denim",
+      "Fit": "High-rise",
+      "Style": "Casual"
+    },
+    "tags": ["jeans", "denim", "fashion"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD083",
+    "sku": "KRY-HOM-009",
+    "name": "Elegant Decorative Floor Mirror",
+    "slug": "elegant-decorative-floor-mirror",
+    "brand": "CasaLiving",
+    "categoryId": "CAT003",
+    "subcategory": "Home Decor",
+    "description": "A decorative floor mirror concept listing for modern bedroom and living room interiors.",
+    "price": 2799,
+    "mrp": 3599,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 48 },
+    "inventory": { "quantity": 12, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600",
+        "alt": "Decorative home mirror",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Floor mirror",
+      "Style": "Modern",
+      "Usage": "Home decoration"
+    },
+    "tags": ["mirror", "home", "decor"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD084",
+    "sku": "KRY-BEA-009",
+    "name": "Refreshing Facial Toner",
+    "slug": "refreshing-facial-toner",
+    "brand": "GlowNest",
+    "categoryId": "CAT004",
+    "subcategory": "Skincare",
+    "description": "A demo facial toner concept listing for an everyday skincare routine.",
+    "price": 349,
+    "mrp": 499,
+    "currency": "INR",
+    "rating": { "average": 4.4, "count": 52 },
+    "inventory": { "quantity": 39, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600",
+        "alt": "Skincare toner product",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Facial toner",
+      "Category": "Skincare",
+      "Usage": "Personal care"
+    },
+    "tags": ["toner", "skincare", "beauty"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD085",
+    "sku": "KRY-ACC-009",
+    "name": "Elegant Pearl Pendant Necklace",
+    "slug": "elegant-pearl-pendant-necklace",
+    "brand": "CarryAll",
+    "categoryId": "CAT005",
+    "subcategory": "Jewellery",
+    "description": "An elegant pendant necklace concept listing for everyday and occasion styling.",
+    "price": 899,
+    "mrp": 1299,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 64 },
+    "inventory": { "quantity": 20, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600",
+        "alt": "Pearl pendant necklace",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Pendant necklace",
+      "Style": "Elegant",
+      "Usage": "Fashion jewellery"
+    },
+    "tags": ["necklace", "jewellery", "accessories"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD086",
+    "sku": "KRY-AUD-009",
+    "name": "Portable Noise-Isolating Earbuds",
+    "slug": "portable-noise-isolating-earbuds",
+    "brand": "SoundCore",
+    "categoryId": "CAT006",
+    "subcategory": "Earbuds",
+    "description": "A portable earbuds concept listing for immersive music listening and everyday calls.",
+    "price": 2299,
+    "mrp": 2999,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 87 },
+    "inventory": { "quantity": 25, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600",
+        "alt": "Wireless audio earbuds",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Wireless earbuds",
+      "Connectivity": "Bluetooth",
+      "Usage": "Music and calls"
+    },
+    "tags": ["earbuds", "audio", "wireless"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD087",
+    "sku": "KRY-BOK-009",
+    "name": "Business and Career Guidebook",
+    "slug": "business-and-career-guidebook",
+    "brand": "ReadMore",
+    "categoryId": "CAT007",
+    "subcategory": "Books",
+    "description": "A demo guidebook concept listing covering business knowledge and career development.",
+    "price": 499,
+    "mrp": 699,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 56 },
+    "inventory": { "quantity": 33, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600",
+        "alt": "Business guidebook",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Format": "Paperback",
+      "Language": "English",
+      "Category": "Business and career"
+    },
+    "tags": ["business", "career", "books"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD088",
+    "sku": "KRY-SPT-009",
+    "name": "Adjustable Fitness Training Bench",
+    "slug": "adjustable-fitness-training-bench",
+    "brand": "FitCore",
+    "categoryId": "CAT008",
+    "subcategory": "Fitness Equipment",
+    "description": "An adjustable workout bench concept listing for general home fitness exercises.",
+    "price": 3499,
+    "mrp": 4499,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 45 },
+    "inventory": { "quantity": 11, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600",
+        "alt": "Fitness workout equipment",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Adjustable workout bench",
+      "Usage": "Home fitness",
+      "Category": "Sports equipment"
+    },
+    "tags": ["fitness bench", "gym", "workout"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD089",
+    "sku": "KRY-TOY-008",
+    "name": "Creative Kids Drawing Kit",
+    "slug": "creative-kids-drawing-kit",
+    "brand": "PlayWorld",
+    "categoryId": "CAT009",
+    "subcategory": "Creative Toys",
+    "description": "A demo drawing kit concept listing for creative activities and artistic play.",
+    "price": 549,
+    "mrp": 799,
+    "currency": "INR",
+    "rating": { "average": 4.5, "count": 58 },
+    "inventory": { "quantity": 31, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600",
+        "alt": "Kids art and drawing supplies",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Type": "Drawing kit",
+      "Usage": "Creative activities",
+      "Category": "Toys and games"
+    },
+    "tags": ["drawing", "art kit", "toys"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  },
+  {
+    "id": "PROD090",
+    "sku": "KRY-GRC-008",
+    "name": "Premium Reusable Glass Storage Jars",
+    "slug": "premium-reusable-glass-storage-jars",
+    "brand": "DailyHarvest",
+    "categoryId": "CAT010",
+    "subcategory": "Kitchen Essentials",
+    "description": "A reusable glass storage jar set concept listing for organizing dry kitchen essentials.",
+    "price": 799,
+    "mrp": 1099,
+    "currency": "INR",
+    "rating": { "average": 4.6, "count": 62 },
+    "inventory": { "quantity": 28, "status": "in_stock" },
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600",
+        "alt": "Kitchen storage jars",
+        "isPrimary": true
+      }
+    ],
+    "specifications": {
+      "Material": "Glass",
+      "Type": "Storage jars",
+      "Usage": "Kitchen organization"
+    },
+    "tags": ["storage jars", "kitchen", "essentials"],
+    "isFeatured": false,
+    "createdAt": "2026-12-27"
+  }
+
 
 ]
 
