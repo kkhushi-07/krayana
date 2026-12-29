@@ -1,4 +1,3 @@
-
 [
   {
     "id": "PROD001",
@@ -32,7 +31,11 @@
       "Battery": "Up to 30 hours",
       "Type": "Over-ear"
     },
-    "tags": ["wireless", "audio", "headphones"],
+    "tags": [
+      "wireless",
+      "audio",
+      "headphones"
+    ],
     "isFeatured": true,
     "createdAt": "2026-12-01"
   },
@@ -68,7 +71,11 @@
       "Closure": "Lace-up",
       "Style": "Casual"
     },
-    "tags": ["sneakers", "shoes", "fashion"],
+    "tags": [
+      "sneakers",
+      "shoes",
+      "fashion"
+    ],
     "isFeatured": true,
     "createdAt": "2026-12-02"
   },
@@ -104,7 +111,11 @@
       "Style": "Minimal",
       "Usage": "Indoor decoration"
     },
-    "tags": ["home", "decor", "vase"],
+    "tags": [
+      "home",
+      "decor",
+      "vase"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-03"
   },
@@ -140,7 +151,11 @@
       "SkinType": "All skin types",
       "Usage": "Daily"
     },
-    "tags": ["beauty", "skincare", "hydration"],
+    "tags": [
+      "beauty",
+      "skincare",
+      "hydration"
+    ],
     "isFeatured": true,
     "createdAt": "2026-12-04"
   },
@@ -176,7 +191,11 @@
       "Strap": "Leather",
       "Style": "Minimal"
     },
-    "tags": ["watch", "accessories", "fashion"],
+    "tags": [
+      "watch",
+      "accessories",
+      "fashion"
+    ],
     "isFeatured": true,
     "createdAt": "2026-12-05"
   },
@@ -212,7 +231,11 @@
       "Battery": "Up to 12 hours",
       "Type": "Portable speaker"
     },
-    "tags": ["speaker", "bluetooth", "audio"],
+    "tags": [
+      "speaker",
+      "bluetooth",
+      "audio"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-06"
   },
@@ -248,7 +271,11 @@
       "Language": "English",
       "Category": "Self-development"
     },
-    "tags": ["book", "reading", "creativity"],
+    "tags": [
+      "book",
+      "reading",
+      "creativity"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-07"
   },
@@ -284,7 +311,11 @@
       "Usage": "Home workout",
       "Type": "Strength training"
     },
-    "tags": ["fitness", "gym", "workout"],
+    "tags": [
+      "fitness",
+      "gym",
+      "workout"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-08"
   },
@@ -320,7 +351,11 @@
       "Type": "Building blocks",
       "AgeGroup": "Demo listing"
     },
-    "tags": ["toys", "games", "building blocks"],
+    "tags": [
+      "toys",
+      "games",
+      "building blocks"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-09"
   },
@@ -355,13 +390,14 @@
       "Type": "Grocery basket",
       "Usage": "Daily essentials"
     },
-    "tags": ["grocery", "essentials", "daily needs"],
+    "tags": [
+      "grocery",
+      "essentials",
+      "daily needs"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-10"
-  }
-
-
-,
+  },
   {
     "id": "PROD011",
     "sku": "KRY-ELE-002",
@@ -384,7 +420,7 @@
     },
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1511709268805-701c1aee8a6f?w=600",
+        "url": "https://cdn.tele2.lt/media/catalog/product/p/e/petekphilippe_id_pro_black_front_rgb_png_3000_20240923.png?height=660",
         "alt": "Premium smartphone",
         "isPrimary": true
       }
@@ -394,7 +430,11 @@
       "Connectivity": "5G",
       "Storage": "128 GB"
     },
-    "tags": ["smartphone", "mobile", "electronics"],
+    "tags": [
+      "smartphone",
+      "mobile",
+      "electronics"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-11"
   },
@@ -430,7 +470,11 @@
       "Storage": "512 GB SSD",
       "Display": "15.6 inch"
     },
-    "tags": ["laptop", "computer", "electronics"],
+    "tags": [
+      "laptop",
+      "computer",
+      "electronics"
+    ],
     "isFeatured": true,
     "createdAt": "2026-12-12"
   },
@@ -466,7 +510,11 @@
       "Fit": "Regular",
       "Style": "Casual"
     },
-    "tags": ["tshirt", "clothing", "fashion"],
+    "tags": [
+      "tshirt",
+      "clothing",
+      "fashion"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-13"
   },
@@ -502,7 +550,11 @@
       "Compartments": "Multiple",
       "Usage": "Travel and everyday"
     },
-    "tags": ["backpack", "travel", "fashion"],
+    "tags": [
+      "backpack",
+      "travel",
+      "fashion"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-14"
   },
@@ -538,7 +590,11 @@
       "Style": "Modern",
       "Usage": "Indoor lighting"
     },
-    "tags": ["lamp", "lighting", "home"],
+    "tags": [
+      "lamp",
+      "lighting",
+      "home"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-15"
   },
@@ -574,7 +630,11 @@
       "Usage": "Daily skincare",
       "Size": "Demo listing"
     },
-    "tags": ["serum", "skincare", "beauty"],
+    "tags": [
+      "serum",
+      "skincare",
+      "beauty"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-16"
   },
@@ -610,7 +670,11 @@
       "Style": "Everyday",
       "Closure": "Zip"
     },
-    "tags": ["handbag", "bag", "accessories"],
+    "tags": [
+      "handbag",
+      "bag",
+      "accessories"
+    ],
     "isFeatured": true,
     "createdAt": "2026-12-17"
   },
@@ -646,7 +710,11 @@
       "Charging": "Charging case",
       "Type": "Wireless earbuds"
     },
-    "tags": ["earbuds", "wireless", "audio"],
+    "tags": [
+      "earbuds",
+      "wireless",
+      "audio"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-18"
   },
@@ -682,7 +750,11 @@
       "Usage": "Writing and planning",
       "Format": "A5"
     },
-    "tags": ["notebook", "stationery", "books"],
+    "tags": [
+      "notebook",
+      "stationery",
+      "books"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-19"
   },
@@ -718,12 +790,14 @@
       "Usage": "Yoga and exercise",
       "Surface": "Non-slip"
     },
-    "tags": ["yoga", "fitness", "exercise"],
+    "tags": [
+      "yoga",
+      "fitness",
+      "exercise"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-20"
-  }
-,
-
+  },
   {
     "id": "PROD021",
     "sku": "KRY-TOY-002",
@@ -736,12 +810,18 @@
     "price": 499,
     "mrp": 699,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 48 },
-    "inventory": { "quantity": 30, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 48
+    },
+    "inventory": {
+      "quantity": 30,
+      "status": "in_stock"
+    },
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1599629954294-14df9ecbf0a1?w=600",
-        "alt": "Educational puzzle toy",
+        "url": "https://elegantsmockers.lk/cdn/shop/files/numbers-wooden-learning-board-small-elegant-smockers-sri-lanka.jpg?crop=center&height=1200&v=1759147260&width=1200",
+        "alt": "Educational wooden puzzle board",
         "isPrimary": true
       }
     ],
@@ -750,7 +830,11 @@
       "Material": "Wood",
       "Usage": "Educational play"
     },
-    "tags": ["puzzle", "toys", "education"],
+    "tags": [
+      "puzzle",
+      "toys",
+      "education"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-21"
   },
@@ -766,8 +850,14 @@
     "price": 899,
     "mrp": 1199,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 59 },
-    "inventory": { "quantity": 25, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 59
+    },
+    "inventory": {
+      "quantity": 25,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?w=600",
@@ -780,7 +870,11 @@
       "Category": "Grocery",
       "Usage": "Food and gifting"
     },
-    "tags": ["dry fruits", "grocery", "gift"],
+    "tags": [
+      "dry fruits",
+      "grocery",
+      "gift"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-21"
   },
@@ -796,8 +890,14 @@
     "price": 2499,
     "mrp": 3299,
     "currency": "INR",
-    "rating": { "average": 4.7, "count": 91 },
-    "inventory": { "quantity": 20, "status": "in_stock" },
+    "rating": {
+      "average": 4.7,
+      "count": 91
+    },
+    "inventory": {
+      "quantity": 20,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1587829741301-dc798b83add3?w=600",
@@ -810,7 +910,11 @@
       "Type": "Mechanical",
       "Usage": "Computing"
     },
-    "tags": ["keyboard", "computer", "electronics"],
+    "tags": [
+      "keyboard",
+      "computer",
+      "electronics"
+    ],
     "isFeatured": true,
     "createdAt": "2026-12-22"
   },
@@ -826,8 +930,14 @@
     "price": 1899,
     "mrp": 2499,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 76 },
-    "inventory": { "quantity": 24, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 76
+    },
+    "inventory": {
+      "quantity": 24,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1543076447-215ad9ba6923?w=600",
@@ -840,7 +950,11 @@
       "Style": "Casual",
       "Fit": "Regular"
     },
-    "tags": ["jacket", "denim", "fashion"],
+    "tags": [
+      "jacket",
+      "denim",
+      "fashion"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-22"
   },
@@ -856,8 +970,14 @@
     "price": 699,
     "mrp": 999,
     "currency": "INR",
-    "rating": { "average": 4.4, "count": 39 },
-    "inventory": { "quantity": 33, "status": "in_stock" },
+    "rating": {
+      "average": 4.4,
+      "count": 39
+    },
+    "inventory": {
+      "quantity": 33,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1494438639946-1ebd1d20bf85?w=600",
@@ -870,7 +990,11 @@
       "Style": "Minimal",
       "Usage": "Desk organization"
     },
-    "tags": ["organizer", "home", "desk"],
+    "tags": [
+      "organizer",
+      "home",
+      "desk"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-22"
   },
@@ -886,8 +1010,14 @@
     "price": 399,
     "mrp": 599,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 83 },
-    "inventory": { "quantity": 42, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 83
+    },
+    "inventory": {
+      "quantity": 42,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1556229010-6c3f2c9ca5f8?w=600",
@@ -900,7 +1030,11 @@
       "Category": "Skincare",
       "Usage": "Daily skincare"
     },
-    "tags": ["skincare", "lotion", "beauty"],
+    "tags": [
+      "skincare",
+      "lotion",
+      "beauty"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-23"
   },
@@ -916,8 +1050,14 @@
     "price": 999,
     "mrp": 1499,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 65 },
-    "inventory": { "quantity": 29, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 65
+    },
+    "inventory": {
+      "quantity": 29,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=600",
@@ -930,7 +1070,11 @@
       "Style": "Classic",
       "Usage": "Fashion accessory"
     },
-    "tags": ["sunglasses", "fashion", "accessories"],
+    "tags": [
+      "sunglasses",
+      "fashion",
+      "accessories"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-23"
   },
@@ -946,8 +1090,14 @@
     "price": 2199,
     "mrp": 2999,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 88 },
-    "inventory": { "quantity": 21, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 88
+    },
+    "inventory": {
+      "quantity": 21,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1599669454699-248893623440?w=600",
@@ -960,7 +1110,11 @@
       "Connectivity": "Wired",
       "Usage": "Gaming and audio"
     },
-    "tags": ["gaming", "headset", "audio"],
+    "tags": [
+      "gaming",
+      "headset",
+      "audio"
+    ],
     "isFeatured": true,
     "createdAt": "2026-12-23"
   },
@@ -976,8 +1130,14 @@
     "price": 349,
     "mrp": 499,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 47 },
-    "inventory": { "quantity": 55, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 47
+    },
+    "inventory": {
+      "quantity": 55,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1517842645767-c639042777db?w=600",
@@ -990,7 +1150,11 @@
       "Language": "English",
       "Usage": "Planning and organization"
     },
-    "tags": ["planner", "stationery", "productivity"],
+    "tags": [
+      "planner",
+      "stationery",
+      "productivity"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-24"
   },
@@ -1006,8 +1170,14 @@
     "price": 599,
     "mrp": 899,
     "currency": "INR",
-    "rating": { "average": 4.4, "count": 58 },
-    "inventory": { "quantity": 36, "status": "in_stock" },
+    "rating": {
+      "average": 4.4,
+      "count": 58
+    },
+    "inventory": {
+      "quantity": 36,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1598289431512-b97b0917affc?w=600",
@@ -1020,12 +1190,14 @@
       "Usage": "Fitness and stretching",
       "Set": "Multiple bands"
     },
-    "tags": ["resistance bands", "fitness", "workout"],
+    "tags": [
+      "resistance bands",
+      "fitness",
+      "workout"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-24"
-  }
-  ,
-
+  },
   {
     "id": "PROD031",
     "sku": "KRY-ELE-005",
@@ -1038,8 +1210,14 @@
     "price": 1499,
     "mrp": 1999,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 61 },
-    "inventory": { "quantity": 28, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 61
+    },
+    "inventory": {
+      "quantity": 28,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=600",
@@ -1052,7 +1230,11 @@
       "Style": "Modern",
       "Usage": "Study and workspace"
     },
-    "tags": ["lamp", "led", "electronics"],
+    "tags": [
+      "lamp",
+      "led",
+      "electronics"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-25"
   },
@@ -1068,8 +1250,14 @@
     "price": 999,
     "mrp": 1499,
     "currency": "INR",
-    "rating": { "average": 4.4, "count": 72 },
-    "inventory": { "quantity": 35, "status": "in_stock" },
+    "rating": {
+      "average": 4.4,
+      "count": 72
+    },
+    "inventory": {
+      "quantity": 35,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?w=600",
@@ -1082,7 +1270,11 @@
       "Style": "Casual",
       "Fit": "Regular"
     },
-    "tags": ["shirt", "clothing", "fashion"],
+    "tags": [
+      "shirt",
+      "clothing",
+      "fashion"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-25"
   },
@@ -1098,8 +1290,14 @@
     "price": 599,
     "mrp": 899,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 44 },
-    "inventory": { "quantity": 40, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 44
+    },
+    "inventory": {
+      "quantity": 40,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?w=600",
@@ -1112,7 +1310,11 @@
       "Style": "Home decor",
       "Usage": "Indoor decoration"
     },
-    "tags": ["cushions", "home", "decor"],
+    "tags": [
+      "cushions",
+      "home",
+      "decor"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-25"
   },
@@ -1128,8 +1330,14 @@
     "price": 349,
     "mrp": 499,
     "currency": "INR",
-    "rating": { "average": 4.4, "count": 56 },
-    "inventory": { "quantity": 38, "status": "in_stock" },
+    "rating": {
+      "average": 4.4,
+      "count": 56
+    },
+    "inventory": {
+      "quantity": 38,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1556228720-195a672e8a03?w=600",
@@ -1142,7 +1350,11 @@
       "Usage": "Daily skincare",
       "Category": "Personal care"
     },
-    "tags": ["cleanser", "skincare", "beauty"],
+    "tags": [
+      "cleanser",
+      "skincare",
+      "beauty"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-25"
   },
@@ -1158,8 +1370,14 @@
     "price": 1199,
     "mrp": 1699,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 52 },
-    "inventory": { "quantity": 23, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 52
+    },
+    "inventory": {
+      "quantity": 23,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600",
@@ -1172,7 +1390,11 @@
       "Style": "Minimal",
       "Usage": "Everyday"
     },
-    "tags": ["bag", "crossbody", "accessories"],
+    "tags": [
+      "bag",
+      "crossbody",
+      "accessories"
+    ],
     "isFeatured": true,
     "createdAt": "2026-12-25"
   },
@@ -1188,8 +1410,14 @@
     "price": 3499,
     "mrp": 4499,
     "currency": "INR",
-    "rating": { "average": 4.7, "count": 68 },
-    "inventory": { "quantity": 16, "status": "in_stock" },
+    "rating": {
+      "average": 4.7,
+      "count": 68
+    },
+    "inventory": {
+      "quantity": 16,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1545454675-3531b543be5d?w=600",
@@ -1202,7 +1430,11 @@
       "Connectivity": "Wireless",
       "Usage": "Home entertainment"
     },
-    "tags": ["soundbar", "speaker", "audio"],
+    "tags": [
+      "soundbar",
+      "speaker",
+      "audio"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-26"
   },
@@ -1218,8 +1450,14 @@
     "price": 449,
     "mrp": 649,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 49 },
-    "inventory": { "quantity": 47, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 49
+    },
+    "inventory": {
+      "quantity": 47,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1519682337058-a94d519337bc?w=600",
@@ -1232,7 +1470,11 @@
       "Language": "English",
       "Usage": "Writing and journaling"
     },
-    "tags": ["journal", "notebook", "stationery"],
+    "tags": [
+      "journal",
+      "notebook",
+      "stationery"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-26"
   },
@@ -1248,12 +1490,18 @@
     "price": 349,
     "mrp": 499,
     "currency": "INR",
-    "rating": { "average": 4.4, "count": 57 },
-    "inventory": { "quantity": 50, "status": "in_stock" },
+    "rating": {
+      "average": 4.4,
+      "count": 57
+    },
+    "inventory": {
+      "quantity": 50,
+      "status": "in_stock"
+    },
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1599058917212-d750089bc07c?w=600",
-        "alt": "Fitness training equipment",
+        "url": "https://rdxsports.co.uk/cdn/shop/files/c11_skipping_ropes_8__1_7706665c-ad0f-46e1-9a97-ca91d2905ebb.jpg?v=1693342709",
+        "alt": "Adjustable skipping rope",
         "isPrimary": true
       }
     ],
@@ -1262,7 +1510,11 @@
       "Feature": "Adjustable length",
       "Usage": "Cardio fitness"
     },
-    "tags": ["jump rope", "fitness", "exercise"],
+    "tags": [
+      "jump rope",
+      "fitness",
+      "exercise"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-26"
   },
@@ -1278,8 +1530,14 @@
     "price": 699,
     "mrp": 999,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 46 },
-    "inventory": { "quantity": 26, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 46
+    },
+    "inventory": {
+      "quantity": 26,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1560961911-ba7ef651a56c?w=600",
@@ -1292,7 +1550,11 @@
       "Type": "Building blocks",
       "Usage": "Creative play"
     },
-    "tags": ["wooden toys", "blocks", "games"],
+    "tags": [
+      "wooden toys",
+      "blocks",
+      "games"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-26"
   },
@@ -1308,8 +1570,14 @@
     "price": 499,
     "mrp": 699,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 62 },
-    "inventory": { "quantity": 45, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 62
+    },
+    "inventory": {
+      "quantity": 45,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600",
@@ -1322,12 +1590,14 @@
       "Type": "Reusable bottle",
       "Usage": "Daily hydration"
     },
-    "tags": ["water bottle", "household", "essentials"],
+    "tags": [
+      "water bottle",
+      "household",
+      "essentials"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
-  }
-  ,
-
+  },
   {
     "id": "PROD041",
     "sku": "KRY-ELE-006",
@@ -1340,8 +1610,14 @@
     "price": 699,
     "mrp": 999,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 74 },
-    "inventory": { "quantity": 45, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 74
+    },
+    "inventory": {
+      "quantity": 45,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1527814050087-3793815479db?w=600",
@@ -1354,7 +1630,11 @@
       "Type": "Optical mouse",
       "Usage": "Computer accessories"
     },
-    "tags": ["mouse", "computer", "electronics"],
+    "tags": [
+      "mouse",
+      "computer",
+      "electronics"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1370,8 +1650,14 @@
     "price": 1399,
     "mrp": 1999,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 81 },
-    "inventory": { "quantity": 28, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 81
+    },
+    "inventory": {
+      "quantity": 28,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?w=600",
@@ -1384,7 +1670,11 @@
       "Style": "Casual",
       "Fit": "Regular"
     },
-    "tags": ["hoodie", "clothing", "fashion"],
+    "tags": [
+      "hoodie",
+      "clothing",
+      "fashion"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1400,8 +1690,14 @@
     "price": 899,
     "mrp": 1299,
     "currency": "INR",
-    "rating": { "average": 4.4, "count": 53 },
-    "inventory": { "quantity": 21, "status": "in_stock" },
+    "rating": {
+      "average": 4.4,
+      "count": 53
+    },
+    "inventory": {
+      "quantity": 21,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1563861826100-9cb868fdbe1c?w=600",
@@ -1414,7 +1710,11 @@
       "Style": "Modern",
       "Usage": "Home decoration"
     },
-    "tags": ["clock", "home", "decor"],
+    "tags": [
+      "clock",
+      "home",
+      "decor"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1430,8 +1730,14 @@
     "price": 449,
     "mrp": 649,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 67 },
-    "inventory": { "quantity": 37, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 67
+    },
+    "inventory": {
+      "quantity": 37,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600",
@@ -1444,7 +1750,11 @@
       "Usage": "Personal care",
       "Category": "Skincare"
     },
-    "tags": ["moisturizer", "skincare", "beauty"],
+    "tags": [
+      "moisturizer",
+      "skincare",
+      "beauty"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1460,8 +1770,14 @@
     "price": 799,
     "mrp": 1199,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 58 },
-    "inventory": { "quantity": 32, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 58
+    },
+    "inventory": {
+      "quantity": 32,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=600",
@@ -1474,7 +1790,11 @@
       "Style": "Classic",
       "Usage": "Everyday accessory"
     },
-    "tags": ["wallet", "fashion", "accessories"],
+    "tags": [
+      "wallet",
+      "fashion",
+      "accessories"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1490,8 +1810,14 @@
     "price": 2499,
     "mrp": 3299,
     "currency": "INR",
-    "rating": { "average": 4.7, "count": 63 },
-    "inventory": { "quantity": 17, "status": "in_stock" },
+    "rating": {
+      "average": 4.7,
+      "count": 63
+    },
+    "inventory": {
+      "quantity": 17,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1590602847861-f357a9332bbc?w=600",
@@ -1504,7 +1830,11 @@
       "Type": "Microphone",
       "Usage": "Recording and streaming"
     },
-    "tags": ["microphone", "recording", "audio"],
+    "tags": [
+      "microphone",
+      "recording",
+      "audio"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1520,8 +1850,14 @@
     "price": 279,
     "mrp": 399,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 46 },
-    "inventory": { "quantity": 52, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 46
+    },
+    "inventory": {
+      "quantity": 52,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600",
@@ -1534,7 +1870,11 @@
       "Usage": "Drawing and illustration",
       "Category": "Art supplies"
     },
-    "tags": ["sketchbook", "art", "stationery"],
+    "tags": [
+      "sketchbook",
+      "art",
+      "stationery"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1550,8 +1890,14 @@
     "price": 499,
     "mrp": 749,
     "currency": "INR",
-    "rating": { "average": 4.4, "count": 61 },
-    "inventory": { "quantity": 34, "status": "in_stock" },
+    "rating": {
+      "average": 4.4,
+      "count": 61
+    },
+    "inventory": {
+      "quantity": 34,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?w=600",
@@ -1564,7 +1910,11 @@
       "Usage": "Fitness",
       "Fit": "Adjustable"
     },
-    "tags": ["gloves", "fitness", "workout"],
+    "tags": [
+      "gloves",
+      "fitness",
+      "workout"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1580,8 +1930,14 @@
     "price": 599,
     "mrp": 899,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 72 },
-    "inventory": { "quantity": 25, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 72
+    },
+    "inventory": {
+      "quantity": 25,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1559454403-b8fb88521f11?w=600",
@@ -1594,7 +1950,11 @@
       "Material": "Soft fabric",
       "Usage": "Toy and gifting"
     },
-    "tags": ["teddy bear", "toy", "gift"],
+    "tags": [
+      "teddy bear",
+      "toy",
+      "gift"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1610,8 +1970,14 @@
     "price": 649,
     "mrp": 949,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 55 },
-    "inventory": { "quantity": 30, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 55
+    },
+    "inventory": {
+      "quantity": 30,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600",
@@ -1624,12 +1990,14 @@
       "Usage": "Kitchen organization",
       "Category": "Household essentials"
     },
-    "tags": ["kitchen", "storage", "essentials"],
+    "tags": [
+      "kitchen",
+      "storage",
+      "essentials"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
-  }
-  ,
-
+  },
   {
     "id": "PROD051",
     "sku": "KRY-ELE-007",
@@ -1642,8 +2010,14 @@
     "price": 18999,
     "mrp": 22999,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 72 },
-    "inventory": { "quantity": 18, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 72
+    },
+    "inventory": {
+      "quantity": 18,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=600",
@@ -1656,7 +2030,11 @@
       "Connectivity": "Wireless",
       "Usage": "Productivity and entertainment"
     },
-    "tags": ["tablet", "electronics", "device"],
+    "tags": [
+      "tablet",
+      "electronics",
+      "device"
+    ],
     "isFeatured": true,
     "createdAt": "2026-12-27"
   },
@@ -1672,8 +2050,14 @@
     "price": 1499,
     "mrp": 1999,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 68 },
-    "inventory": { "quantity": 26, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 68
+    },
+    "inventory": {
+      "quantity": 26,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?w=600",
@@ -1686,7 +2070,11 @@
       "Pattern": "Floral",
       "Fit": "Regular"
     },
-    "tags": ["dress", "summer", "fashion"],
+    "tags": [
+      "dress",
+      "summer",
+      "fashion"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1702,8 +2090,14 @@
     "price": 599,
     "mrp": 899,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 48 },
-    "inventory": { "quantity": 30, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 48
+    },
+    "inventory": {
+      "quantity": 30,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1485955900006-10f4d324d411?w=600",
@@ -1716,7 +2110,11 @@
       "Usage": "Indoor decoration",
       "Style": "Modern"
     },
-    "tags": ["planter", "plants", "home decor"],
+    "tags": [
+      "planter",
+      "plants",
+      "home decor"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1732,8 +2130,14 @@
     "price": 699,
     "mrp": 999,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 57 },
-    "inventory": { "quantity": 34, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 57
+    },
+    "inventory": {
+      "quantity": 34,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1512496015851-a90fb38ba796?w=600",
@@ -1746,7 +2150,11 @@
       "Usage": "Beauty and cosmetics",
       "Collection": "Demo listing"
     },
-    "tags": ["makeup", "brushes", "beauty"],
+    "tags": [
+      "makeup",
+      "brushes",
+      "beauty"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1762,8 +2170,14 @@
     "price": 499,
     "mrp": 799,
     "currency": "INR",
-    "rating": { "average": 4.4, "count": 43 },
-    "inventory": { "quantity": 25, "status": "in_stock" },
+    "rating": {
+      "average": 4.4,
+      "count": 43
+    },
+    "inventory": {
+      "quantity": 25,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1611591437281-460bfbe1220a?w=600",
@@ -1776,7 +2190,11 @@
       "Style": "Minimalist",
       "Usage": "Fashion accessory"
     },
-    "tags": ["bracelet", "jewellery", "accessories"],
+    "tags": [
+      "bracelet",
+      "jewellery",
+      "accessories"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1792,8 +2210,14 @@
     "price": 399,
     "mrp": 599,
     "currency": "INR",
-    "rating": { "average": 4.3, "count": 79 },
-    "inventory": { "quantity": 55, "status": "in_stock" },
+    "rating": {
+      "average": 4.3,
+      "count": 79
+    },
+    "inventory": {
+      "quantity": 55,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?w=600",
@@ -1806,7 +2230,11 @@
       "Type": "Earphones",
       "Usage": "Music and calls"
     },
-    "tags": ["earphones", "audio", "music"],
+    "tags": [
+      "earphones",
+      "audio",
+      "music"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1822,8 +2250,14 @@
     "price": 549,
     "mrp": 799,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 52 },
-    "inventory": { "quantity": 40, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 52
+    },
+    "inventory": {
+      "quantity": 40,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=600",
@@ -1836,7 +2270,11 @@
       "Language": "English",
       "Usage": "Reading"
     },
-    "tags": ["story books", "reading", "books"],
+    "tags": [
+      "story books",
+      "reading",
+      "books"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1852,12 +2290,18 @@
     "price": 299,
     "mrp": 449,
     "currency": "INR",
-    "rating": { "average": 4.4, "count": 49 },
-    "inventory": { "quantity": 38, "status": "in_stock" },
+    "rating": {
+      "average": 4.4,
+      "count": 49
+    },
+    "inventory": {
+      "quantity": 38,
+      "status": "in_stock"
+    },
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1599058917212-d750089bc07c?w=600",
-        "alt": "Fitness training equipment",
+        "url": "https://www.escaladesports.com/cdn/shop/files/batch-1-adidas-adjustable-grip-trainer__adac-11400gr_1.jpg?v=1764101740",
+        "alt": "Adjustable hand grip trainer",
         "isPrimary": true
       }
     ],
@@ -1866,7 +2310,11 @@
       "Feature": "Adjustable resistance",
       "Usage": "Fitness training"
     },
-    "tags": ["grip trainer", "fitness", "exercise"],
+    "tags": [
+      "grip trainer",
+      "fitness",
+      "exercise"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1882,8 +2330,14 @@
     "price": 449,
     "mrp": 649,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 61 },
-    "inventory": { "quantity": 32, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 61
+    },
+    "inventory": {
+      "quantity": 32,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600",
@@ -1896,7 +2350,11 @@
       "Usage": "Creative activities",
       "Category": "Toys and games"
     },
-    "tags": ["craft", "art", "creative toys"],
+    "tags": [
+      "craft",
+      "art",
+      "creative toys"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1912,8 +2370,14 @@
     "price": 249,
     "mrp": 399,
     "currency": "INR",
-    "rating": { "average": 4.4, "count": 44 },
-    "inventory": { "quantity": 60, "status": "in_stock" },
+    "rating": {
+      "average": 4.4,
+      "count": 44
+    },
+    "inventory": {
+      "quantity": 60,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=600",
@@ -1926,12 +2390,14 @@
       "Usage": "Grocery shopping",
       "Category": "Household essentials"
     },
-    "tags": ["shopping bags", "grocery", "reusable"],
+    "tags": [
+      "shopping bags",
+      "grocery",
+      "reusable"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
-  }
-  ,
-
+  },
   {
     "id": "PROD061",
     "sku": "KRY-ELE-008",
@@ -1944,8 +2410,14 @@
     "price": 8999,
     "mrp": 10999,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 74 },
-    "inventory": { "quantity": 16, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 74
+    },
+    "inventory": {
+      "quantity": 16,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1527443224154-c4a3942d3acf?w=600",
@@ -1958,7 +2430,11 @@
       "Type": "LED monitor",
       "Usage": "Computing"
     },
-    "tags": ["monitor", "computer", "electronics"],
+    "tags": [
+      "monitor",
+      "computer",
+      "electronics"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -1974,8 +2450,14 @@
     "price": 1699,
     "mrp": 2299,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 82 },
-    "inventory": { "quantity": 22, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 82
+    },
+    "inventory": {
+      "quantity": 22,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=600",
@@ -1988,7 +2470,11 @@
       "Type": "Handbag",
       "Usage": "Everyday fashion"
     },
-    "tags": ["handbag", "fashion", "accessories"],
+    "tags": [
+      "handbag",
+      "fashion",
+      "accessories"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2004,8 +2490,14 @@
     "price": 1299,
     "mrp": 1799,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 66 },
-    "inventory": { "quantity": 27, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 66
+    },
+    "inventory": {
+      "quantity": 27,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?w=600",
@@ -2018,7 +2510,11 @@
       "Type": "Bedsheet set",
       "Usage": "Bedroom"
     },
-    "tags": ["bedsheet", "bedding", "home"],
+    "tags": [
+      "bedsheet",
+      "bedding",
+      "home"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2034,8 +2530,14 @@
     "price": 299,
     "mrp": 449,
     "currency": "INR",
-    "rating": { "average": 4.4, "count": 59 },
-    "inventory": { "quantity": 41, "status": "in_stock" },
+    "rating": {
+      "average": 4.4,
+      "count": 59
+    },
+    "inventory": {
+      "quantity": 41,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600",
@@ -2048,7 +2550,11 @@
       "Category": "Hair care",
       "Usage": "Personal care"
     },
-    "tags": ["shampoo", "hair care", "beauty"],
+    "tags": [
+      "shampoo",
+      "hair care",
+      "beauty"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2064,8 +2570,14 @@
     "price": 2499,
     "mrp": 3299,
     "currency": "INR",
-    "rating": { "average": 4.7, "count": 91 },
-    "inventory": { "quantity": 19, "status": "in_stock" },
+    "rating": {
+      "average": 4.7,
+      "count": 91
+    },
+    "inventory": {
+      "quantity": 19,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
@@ -2078,7 +2590,11 @@
       "Strap": "Metal",
       "Style": "Modern"
     },
-    "tags": ["watch", "wristwatch", "accessories"],
+    "tags": [
+      "watch",
+      "wristwatch",
+      "accessories"
+    ],
     "isFeatured": true,
     "createdAt": "2026-12-27"
   },
@@ -2094,8 +2610,14 @@
     "price": 2799,
     "mrp": 3699,
     "currency": "INR",
-    "rating": { "average": 4.7, "count": 96 },
-    "inventory": { "quantity": 23, "status": "in_stock" },
+    "rating": {
+      "average": 4.7,
+      "count": 96
+    },
+    "inventory": {
+      "quantity": 23,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
@@ -2108,7 +2630,11 @@
       "Connectivity": "Wireless",
       "Usage": "Music and entertainment"
     },
-    "tags": ["headphones", "wireless", "audio"],
+    "tags": [
+      "headphones",
+      "wireless",
+      "audio"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2124,8 +2650,14 @@
     "price": 249,
     "mrp": 399,
     "currency": "INR",
-    "rating": { "average": 4.4, "count": 38 },
-    "inventory": { "quantity": 65, "status": "in_stock" },
+    "rating": {
+      "average": 4.4,
+      "count": 38
+    },
+    "inventory": {
+      "quantity": 65,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=600",
@@ -2138,7 +2670,11 @@
       "Usage": "Office and study",
       "Category": "Stationery"
     },
-    "tags": ["pens", "writing", "stationery"],
+    "tags": [
+      "pens",
+      "writing",
+      "stationery"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2154,8 +2690,14 @@
     "price": 899,
     "mrp": 1299,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 63 },
-    "inventory": { "quantity": 29, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 63
+    },
+    "inventory": {
+      "quantity": 29,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=600",
@@ -2168,7 +2710,11 @@
       "Usage": "Home fitness",
       "Category": "Sports"
     },
-    "tags": ["fitness", "exercise", "workout"],
+    "tags": [
+      "fitness",
+      "exercise",
+      "workout"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2184,8 +2730,14 @@
     "price": 349,
     "mrp": 499,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 57 },
-    "inventory": { "quantity": 43, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 57
+    },
+    "inventory": {
+      "quantity": 43,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600",
@@ -2198,7 +2750,11 @@
       "Usage": "Creative activities",
       "Category": "Toys and games"
     },
-    "tags": ["colouring", "books", "creative toys"],
+    "tags": [
+      "colouring",
+      "books",
+      "creative toys"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2214,8 +2770,14 @@
     "price": 549,
     "mrp": 799,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 51 },
-    "inventory": { "quantity": 36, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 51
+    },
+    "inventory": {
+      "quantity": 36,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600",
@@ -2228,12 +2790,14 @@
       "Usage": "Kitchen organization",
       "Category": "Household essentials"
     },
-    "tags": ["storage", "kitchen", "essentials"],
+    "tags": [
+      "storage",
+      "kitchen",
+      "essentials"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
-  }
-  ,
-
+  },
   {
     "id": "PROD071",
     "sku": "KRY-ELE-009",
@@ -2246,8 +2810,14 @@
     "price": 2999,
     "mrp": 3999,
     "currency": "INR",
-    "rating": { "average": 4.7, "count": 83 },
-    "inventory": { "quantity": 21, "status": "in_stock" },
+    "rating": {
+      "average": 4.7,
+      "count": 83
+    },
+    "inventory": {
+      "quantity": 21,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=600",
@@ -2260,7 +2830,11 @@
       "Type": "Wireless speaker",
       "Usage": "Home entertainment"
     },
-    "tags": ["speaker", "bluetooth", "electronics"],
+    "tags": [
+      "speaker",
+      "bluetooth",
+      "electronics"
+    ],
     "isFeatured": true,
     "createdAt": "2026-12-27"
   },
@@ -2276,8 +2850,14 @@
     "price": 1599,
     "mrp": 2199,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 71 },
-    "inventory": { "quantity": 24, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 71
+    },
+    "inventory": {
+      "quantity": 24,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1533867617858-e7b97e060509?w=600",
@@ -2290,7 +2870,11 @@
       "Style": "Casual",
       "Closure": "Slip-on"
     },
-    "tags": ["loafers", "footwear", "fashion"],
+    "tags": [
+      "loafers",
+      "footwear",
+      "fashion"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2306,8 +2890,14 @@
     "price": 2499,
     "mrp": 3299,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 57 },
-    "inventory": { "quantity": 14, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 57
+    },
+    "inventory": {
+      "quantity": 14,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1594620302200-9a762244a156?w=600",
@@ -2320,7 +2910,11 @@
       "Style": "Modern",
       "Usage": "Home organization"
     },
-    "tags": ["shelf", "storage", "home"],
+    "tags": [
+      "shelf",
+      "storage",
+      "home"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2336,8 +2930,14 @@
     "price": 399,
     "mrp": 599,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 64 },
-    "inventory": { "quantity": 32, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 64
+    },
+    "inventory": {
+      "quantity": 32,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600",
@@ -2350,7 +2950,11 @@
       "Category": "Hair care",
       "Usage": "Personal care"
     },
-    "tags": ["hair serum", "hair care", "beauty"],
+    "tags": [
+      "hair serum",
+      "hair care",
+      "beauty"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2366,8 +2970,14 @@
     "price": 1799,
     "mrp": 2499,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 73 },
-    "inventory": { "quantity": 19, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 73
+    },
+    "inventory": {
+      "quantity": 19,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=600",
@@ -2380,7 +2990,11 @@
       "Usage": "Travel",
       "Compartments": "Multiple"
     },
-    "tags": ["duffel bag", "travel", "accessories"],
+    "tags": [
+      "duffel bag",
+      "travel",
+      "accessories"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2396,8 +3010,14 @@
     "price": 3299,
     "mrp": 4299,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 48 },
-    "inventory": { "quantity": 13, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 48
+    },
+    "inventory": {
+      "quantity": 13,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1593359677879-a4bb92f829d1?w=600",
@@ -2410,7 +3030,11 @@
       "Type": "Speakerphone",
       "Usage": "Online meetings"
     },
-    "tags": ["speakerphone", "audio", "meetings"],
+    "tags": [
+      "speakerphone",
+      "audio",
+      "meetings"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2426,8 +3050,14 @@
     "price": 399,
     "mrp": 549,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 42 },
-    "inventory": { "quantity": 36, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 42
+    },
+    "inventory": {
+      "quantity": 36,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600",
@@ -2440,7 +3070,11 @@
       "Language": "English",
       "Usage": "Recipe planning"
     },
-    "tags": ["journal", "recipe", "stationery"],
+    "tags": [
+      "journal",
+      "recipe",
+      "stationery"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2456,8 +3090,14 @@
     "price": 899,
     "mrp": 1299,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 56 },
-    "inventory": { "quantity": 20, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 56
+    },
+    "inventory": {
+      "quantity": 20,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1518611012118-696072aa579a?w=600",
@@ -2470,7 +3110,11 @@
       "Usage": "Stretching and recovery",
       "Category": "Fitness"
     },
-    "tags": ["foam roller", "fitness", "exercise"],
+    "tags": [
+      "foam roller",
+      "fitness",
+      "exercise"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2486,8 +3130,14 @@
     "price": 999,
     "mrp": 1399,
     "currency": "INR",
-    "rating": { "average": 4.7, "count": 69 },
-    "inventory": { "quantity": 22, "status": "in_stock" },
+    "rating": {
+      "average": 4.7,
+      "count": 69
+    },
+    "inventory": {
+      "quantity": 22,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=600",
@@ -2500,7 +3150,11 @@
       "Usage": "Creative play",
       "Category": "Toys and games"
     },
-    "tags": ["magnetic tiles", "toys", "building"],
+    "tags": [
+      "magnetic tiles",
+      "toys",
+      "building"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2516,8 +3170,14 @@
     "price": 499,
     "mrp": 749,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 54 },
-    "inventory": { "quantity": 31, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 54
+    },
+    "inventory": {
+      "quantity": 31,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=600",
@@ -2530,12 +3190,14 @@
       "Usage": "Food carrying",
       "Category": "Household essentials"
     },
-    "tags": ["lunch bag", "food storage", "essentials"],
+    "tags": [
+      "lunch bag",
+      "food storage",
+      "essentials"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
-  }
-  ,
-
+  },
   {
     "id": "PROD081",
     "sku": "KRY-ELE-010",
@@ -2548,8 +3210,14 @@
     "price": 1999,
     "mrp": 2699,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 78 },
-    "inventory": { "quantity": 24, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 78
+    },
+    "inventory": {
+      "quantity": 24,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1557935728-e6d1eaabe558?w=600",
@@ -2562,7 +3230,11 @@
       "Connectivity": "Bluetooth",
       "Usage": "Activity tracking"
     },
-    "tags": ["fitness band", "wearable", "electronics"],
+    "tags": [
+      "fitness band",
+      "wearable",
+      "electronics"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2578,8 +3250,14 @@
     "price": 1299,
     "mrp": 1799,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 73 },
-    "inventory": { "quantity": 30, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 73
+    },
+    "inventory": {
+      "quantity": 30,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?w=600",
@@ -2592,7 +3270,11 @@
       "Fit": "High-rise",
       "Style": "Casual"
     },
-    "tags": ["jeans", "denim", "fashion"],
+    "tags": [
+      "jeans",
+      "denim",
+      "fashion"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2608,8 +3290,14 @@
     "price": 2799,
     "mrp": 3599,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 48 },
-    "inventory": { "quantity": 12, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 48
+    },
+    "inventory": {
+      "quantity": 12,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600",
@@ -2622,7 +3310,11 @@
       "Style": "Modern",
       "Usage": "Home decoration"
     },
-    "tags": ["mirror", "home", "decor"],
+    "tags": [
+      "mirror",
+      "home",
+      "decor"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2638,8 +3330,14 @@
     "price": 349,
     "mrp": 499,
     "currency": "INR",
-    "rating": { "average": 4.4, "count": 52 },
-    "inventory": { "quantity": 39, "status": "in_stock" },
+    "rating": {
+      "average": 4.4,
+      "count": 52
+    },
+    "inventory": {
+      "quantity": 39,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?w=600",
@@ -2652,7 +3350,11 @@
       "Category": "Skincare",
       "Usage": "Personal care"
     },
-    "tags": ["toner", "skincare", "beauty"],
+    "tags": [
+      "toner",
+      "skincare",
+      "beauty"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2668,8 +3370,14 @@
     "price": 899,
     "mrp": 1299,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 64 },
-    "inventory": { "quantity": 20, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 64
+    },
+    "inventory": {
+      "quantity": 20,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=600",
@@ -2682,7 +3390,11 @@
       "Style": "Elegant",
       "Usage": "Fashion jewellery"
     },
-    "tags": ["necklace", "jewellery", "accessories"],
+    "tags": [
+      "necklace",
+      "jewellery",
+      "accessories"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2698,8 +3410,14 @@
     "price": 2299,
     "mrp": 2999,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 87 },
-    "inventory": { "quantity": 25, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 87
+    },
+    "inventory": {
+      "quantity": 25,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1606220945770-b5b6c2c55bf1?w=600",
@@ -2712,7 +3430,11 @@
       "Connectivity": "Bluetooth",
       "Usage": "Music and calls"
     },
-    "tags": ["earbuds", "audio", "wireless"],
+    "tags": [
+      "earbuds",
+      "audio",
+      "wireless"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2728,8 +3450,14 @@
     "price": 499,
     "mrp": 699,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 56 },
-    "inventory": { "quantity": 33, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 56
+    },
+    "inventory": {
+      "quantity": 33,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1544947950-fa07a98d237f?w=600",
@@ -2742,7 +3470,11 @@
       "Language": "English",
       "Category": "Business and career"
     },
-    "tags": ["business", "career", "books"],
+    "tags": [
+      "business",
+      "career",
+      "books"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2758,8 +3490,14 @@
     "price": 3499,
     "mrp": 4499,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 45 },
-    "inventory": { "quantity": 11, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 45
+    },
+    "inventory": {
+      "quantity": 11,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?w=600",
@@ -2772,7 +3510,11 @@
       "Usage": "Home fitness",
       "Category": "Sports equipment"
     },
-    "tags": ["fitness bench", "gym", "workout"],
+    "tags": [
+      "fitness bench",
+      "gym",
+      "workout"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2788,8 +3530,14 @@
     "price": 549,
     "mrp": 799,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 58 },
-    "inventory": { "quantity": 31, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 58
+    },
+    "inventory": {
+      "quantity": 31,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1513364776144-60967b0f800f?w=600",
@@ -2802,7 +3550,11 @@
       "Usage": "Creative activities",
       "Category": "Toys and games"
     },
-    "tags": ["drawing", "art kit", "toys"],
+    "tags": [
+      "drawing",
+      "art kit",
+      "toys"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2818,8 +3570,14 @@
     "price": 799,
     "mrp": 1099,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 62 },
-    "inventory": { "quantity": 28, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 62
+    },
+    "inventory": {
+      "quantity": 28,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1490645935967-10de6ba17061?w=600",
@@ -2832,12 +3590,14 @@
       "Type": "Storage jars",
       "Usage": "Kitchen organization"
     },
-    "tags": ["storage jars", "kitchen", "essentials"],
+    "tags": [
+      "storage jars",
+      "kitchen",
+      "essentials"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
-  }
-  ,
-
+  },
   {
     "id": "PROD091",
     "sku": "KRY-ELE-011",
@@ -2850,8 +3610,14 @@
     "price": 2499,
     "mrp": 3299,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 65 },
-    "inventory": { "quantity": 18, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 65
+    },
+    "inventory": {
+      "quantity": 18,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1519389950473-47ba0277781c?w=600",
@@ -2864,7 +3630,11 @@
       "Connectivity": "WiFi",
       "Usage": "Home networking"
     },
-    "tags": ["router", "wifi", "electronics"],
+    "tags": [
+      "router",
+      "wifi",
+      "electronics"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2880,8 +3650,14 @@
     "price": 1799,
     "mrp": 2399,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 59 },
-    "inventory": { "quantity": 23, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 59
+    },
+    "inventory": {
+      "quantity": 23,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?w=600",
@@ -2894,7 +3670,11 @@
       "Style": "Classic",
       "Usage": "Office and occasions"
     },
-    "tags": ["formal shoes", "footwear", "fashion"],
+    "tags": [
+      "formal shoes",
+      "footwear",
+      "fashion"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2910,8 +3690,14 @@
     "price": 699,
     "mrp": 999,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 47 },
-    "inventory": { "quantity": 29, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 47
+    },
+    "inventory": {
+      "quantity": 29,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=600",
@@ -2924,7 +3710,11 @@
       "Style": "Modern",
       "Usage": "Home organization"
     },
-    "tags": ["storage", "basket", "home"],
+    "tags": [
+      "storage",
+      "basket",
+      "home"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2940,8 +3730,14 @@
     "price": 199,
     "mrp": 299,
     "currency": "INR",
-    "rating": { "average": 4.4, "count": 62 },
-    "inventory": { "quantity": 48, "status": "in_stock" },
+    "rating": {
+      "average": 4.4,
+      "count": 62
+    },
+    "inventory": {
+      "quantity": 48,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?w=600",
@@ -2954,7 +3750,11 @@
       "Category": "Personal care",
       "Usage": "Daily care"
     },
-    "tags": ["lip care", "balm", "beauty"],
+    "tags": [
+      "lip care",
+      "balm",
+      "beauty"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -2970,8 +3770,14 @@
     "price": 599,
     "mrp": 899,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 53 },
-    "inventory": { "quantity": 31, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 53
+    },
+    "inventory": {
+      "quantity": 31,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1627123424574-724758594e93?w=600",
@@ -2984,7 +3790,11 @@
       "Style": "Classic",
       "Usage": "Everyday wear"
     },
-    "tags": ["belt", "fashion", "accessories"],
+    "tags": [
+      "belt",
+      "fashion",
+      "accessories"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -3000,8 +3810,14 @@
     "price": 1999,
     "mrp": 2699,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 46 },
-    "inventory": { "quantity": 17, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 46
+    },
+    "inventory": {
+      "quantity": 17,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=600",
@@ -3014,7 +3830,11 @@
       "Usage": "Music playback",
       "Category": "Audio"
     },
-    "tags": ["audio player", "music", "audio"],
+    "tags": [
+      "audio player",
+      "music",
+      "audio"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -3030,8 +3850,14 @@
     "price": 299,
     "mrp": 449,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 41 },
-    "inventory": { "quantity": 58, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 41
+    },
+    "inventory": {
+      "quantity": 58,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=600",
@@ -3044,7 +3870,11 @@
       "Language": "English",
       "Usage": "Writing and planning"
     },
-    "tags": ["notebook", "business", "stationery"],
+    "tags": [
+      "notebook",
+      "business",
+      "stationery"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -3060,8 +3890,14 @@
     "price": 649,
     "mrp": 949,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 59 },
-    "inventory": { "quantity": 34, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 59
+    },
+    "inventory": {
+      "quantity": 34,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=600",
@@ -3074,7 +3910,11 @@
       "Usage": "Sports and hydration",
       "Category": "Fitness"
     },
-    "tags": ["water bottle", "fitness", "sports"],
+    "tags": [
+      "water bottle",
+      "fitness",
+      "sports"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -3090,8 +3930,14 @@
     "price": 799,
     "mrp": 1199,
     "currency": "INR",
-    "rating": { "average": 4.6, "count": 67 },
-    "inventory": { "quantity": 24, "status": "in_stock" },
+    "rating": {
+      "average": 4.6,
+      "count": 67
+    },
+    "inventory": {
+      "quantity": 24,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1610890716171-6b1bb98ffd09?w=600",
@@ -3104,7 +3950,11 @@
       "Usage": "Family entertainment",
       "Category": "Toys and games"
     },
-    "tags": ["board games", "family", "toys"],
+    "tags": [
+      "board games",
+      "family",
+      "toys"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   },
@@ -3120,8 +3970,14 @@
     "price": 399,
     "mrp": 599,
     "currency": "INR",
-    "rating": { "average": 4.5, "count": 58 },
-    "inventory": { "quantity": 40, "status": "in_stock" },
+    "rating": {
+      "average": 4.5,
+      "count": 58
+    },
+    "inventory": {
+      "quantity": 40,
+      "status": "in_stock"
+    },
     "images": [
       {
         "url": "https://images.unsplash.com/photo-1544787219-7f47ccb76574?w=600",
@@ -3134,10 +3990,12 @@
       "Category": "Beverages",
       "Usage": "Pantry essentials"
     },
-    "tags": ["tea", "beverages", "grocery"],
+    "tags": [
+      "tea",
+      "beverages",
+      "grocery"
+    ],
     "isFeatured": false,
     "createdAt": "2026-12-27"
   }
 ]
-
-
